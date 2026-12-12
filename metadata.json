@@ -1,0 +1,6 @@
+{
+  "name": "M&S Quiz",
+  "description": "مسابقة تفاعلية بالعربية والإنجليزية: لعب فردي، ضد الذكاء الاصطناعي، ترتيب TOP 10 اليومي، أسئلة اللاعبين، وغرف جماعية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

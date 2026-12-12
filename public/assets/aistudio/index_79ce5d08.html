@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M&S Quiz</title><meta name="theme-color" content="#000000"><link rel="icon" href="data:image/png;base64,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">
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#2d3380,#0f1226);color:#fff;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;display:flex;flex-direction:column;align-items:center}
+#app{width:100%;max-width:480px;padding:20px;text-align:center}
+svg.logo{width:150px;height:150px;filter:drop-shadow(0 6px 14px #0008)}
+h2,h3{margin:14px 0}
+button,input{width:100%;padding:14px;margin:6px 0;border-radius:14px;border:2px solid #ffffff22;font:inherit;font-size:1.05rem}
+button{background:#1d2250;color:#fff;cursor:pointer;transition:.15s}
+button:active{transform:scale(.97)}
+button:hover{border-color:#ffcc33}
+button.g{background:transparent}
+select{padding:8px;border-radius:10px;font:inherit;margin:4px}input{background:#fff;color:#111;text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+#tm{background:#ffcc33;color:#111;border-radius:50%;width:38px;height:38px;line-height:38px}
+.lv{padding:4px 10px;border-radius:20px;font-size:.85rem;background:#33d1ff;color:#111}
+.l2{background:#7dff8a}.l3{background:#ffa133}.l4{background:#ff4d6d;color:#fff}
+.o.ok{background:#1faa59}.o.no{background:#d63a4f}.o.me{border-color:#ffcc33}
+.code{font-size:2rem;letter-spacing:6px;color:#ffcc33}
+ul{list-style:none;padding:0}li{background:#ffffff14;margin:5px 0;padding:8px;border-radius:10px;display:flex;justify-content:space-between}
+footer{margin-top:auto;padding:18px 10px;text-align:center;font-size:.95rem;opacity:.9}@keyframes pop{0%{transform:translate(-50%,0) scale(.3);opacity:0}20%{opacity:1;transform:translate(-50%,-20px) scale(1.2)}100%{transform:translate(-50%,-150px) scale(1);opacity:0}}
+.pts{position:fixed;left:50%;top:40%;font-weight:900;pointer-events:none;z-index:9;white-space:nowrap;animation:pop 1.5s ease-out forwards;text-shadow:0 3px 12px #000a}
+@keyframes fall{to{transform:translate(var(--x),var(--y)) rotate(720deg);opacity:0}}
+.pc{position:fixed;left:50%;top:45%;width:10px;height:14px;pointer-events:none;z-index:9;animation:fall 1.7s ease-out forwards}
+@keyframes fl{0%{opacity:1}100%{opacity:0}}
+.flash{position:fixed;inset:0;pointer-events:none;z-index:8;animation:fl 1s ease-out forwards}
+@keyframes shk{0%,100%{transform:none}20%{transform:translate(-10px,6px)}40%{transform:translate(9px,-7px)}60%{transform:translate(-8px,-5px)}80%{transform:translate(7px,6px)}}
+.shake{animation:shk .5s 3}
+@keyframes in{from{opacity:0;transform:translateX(-30px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes nx{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes pop2{from{transform:scale(0)}to{transform:scale(1)}}
+ul li{animation:in .45s both;background:linear-gradient(90deg,#ffffff1c,#ffffff0a);border:1px solid #ffffff22;border-radius:14px;padding:10px 12px;margin:7px 0;gap:10px;align-items:center}
+ul.lb li{position:relative;overflow:hidden;border-color:var(--c);box-shadow:0 0 14px color-mix(in srgb,var(--c) 40%,transparent)}
+ul.lb li::before{content:"";position:absolute;inset:0 0 0 auto;width:var(--w);background:linear-gradient(270deg,color-mix(in srgb,var(--c) 50%,transparent),transparent);z-index:0}
+ul.lb li>*{position:relative;z-index:1}
+.rk{font-size:1.4rem;min-width:32px;animation:bob 1.6s infinite}
+.nm{flex:1;text-align:right;font-weight:700}
+.sc{font-size:1.3rem;color:var(--c)}
+.st{font-size:.9rem;padding:3px 9px;border-radius:20px;font-weight:700;animation:pop2 .5s both}
+.st.y{background:#1faa59}.st.n{background:#d63a4f}.st.z{background:#6b7080}
+.nx{height:6px;margin-top:12px;border-radius:4px;background:linear-gradient(90deg,#ffcc33,#ff4d6d,#33d1ff);transform-origin:right;animation:nx 3s linear forwards}
+.o{font-weight:700;border:none;box-shadow:0 4px 0 #0006}
+.o:nth-of-type(1){background:linear-gradient(135deg,#ff4d6d,#b5179e)}
+.o:nth-of-type(2){background:linear-gradient(135deg,#33d1ff,#4361ee)}
+.o:nth-of-type(3){background:linear-gradient(135deg,#ffcc33,#f77f00);color:#111}
+.o:nth-of-type(4){background:linear-gradient(135deg,#7dff8a,#06a77d);color:#111}
+.o:nth-of-type(5){background:linear-gradient(135deg,#c77dff,#7b2cbf)}
+.o.ok{background:#1faa59!important;color:#fff!important}.o.no{background:#d63a4f!important;color:#fff!important}
+#bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+#bg span{position:absolute;bottom:-70px;font-size:var(--s);opacity:.2;animation:up var(--d) linear infinite}
+@keyframes up{to{transform:translateY(-115vh) rotate(360deg)}}
+#app,footer{position:relative;z-index:1}
+@keyframes mx{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+body[data-c=gen]{background:radial-gradient(circle at top,#6a4cff,#1b1464 75%)}
+body[data-c=geo]{background:linear-gradient(160deg,#0b8fb5,#0a3d62 55%,#145a32)}
+body[data-c=islam]{background:radial-gradient(circle at top,#1e9e63,#06311f 75%)}
+body[data-c=foot]{background:repeating-linear-gradient(90deg,#145c2b 0 70px,#17692f 70px 140px)}
+body[data-c=mix]{background:linear-gradient(135deg,#7b2cbf,#ff4d6d,#ff9e00,#06a77d,#4361ee);background-size:400% 400%;animation:mx 12s ease infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+svg.logo{animation:flt 3s ease-in-out infinite}
+.ttl{font-size:2rem;font-weight:900;background:linear-gradient(90deg,#ffcc33,#ff4d6d,#33d1ff);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0}
+.sub{opacity:.85;margin:0 0 12px}
+input:focus{outline:none;box-shadow:0 0 0 4px #ffcc3388}
+.btn{background:linear-gradient(135deg,#ffcc33,#ff4d6d);color:#111;font-weight:800;border:none;box-shadow:0 5px 0 #0006;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,#fff8,transparent);transform:skewX(-20deg);animation:shn 2.5s infinite}
+@keyframes shn{to{left:140%}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 8px;margin:0;border:none;border-radius:18px;background:linear-gradient(135deg,var(--g1),var(--g2));font-weight:800;box-shadow:0 6px 0 #0007;animation:in .5s both}
+.card i{font-style:normal;font-size:2.3rem;transition:.2s}
+.card:hover i{transform:scale(1.3) rotate(-8deg)}
+.card.w{grid-column:span 2}
+.row{display:flex;align-items:center;gap:12px;text-align:right;padding:14px;border:none;border-radius:16px;background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 5px 0 #0007;animation:in .5s both}
+.row i{font-style:normal;font-size:1.9rem}
+.row small{display:block;font-weight:400;opacity:.9}
+img.logo{width:170px;height:170px;border-radius:34px;filter:drop-shadow(0 6px 22px #ffd60a55);animation:flt 3s ease-in-out infinite}
+body{background:radial-gradient(circle at top,#3a3000,#000 70%)}
+body[data-c=gen]{background:radial-gradient(circle at top,#3a2a8a,#06030f 75%)}
+body[data-c=geo]{background:linear-gradient(160deg,#07506b,#020f1a 60%,#05210f)}
+body[data-c=islam]{background:radial-gradient(circle at top,#0b5a38,#010a06 80%)}
+body[data-c=foot]{background:repeating-linear-gradient(90deg,#052b12 0 70px,#073a18 70px 140px)}
+body[data-c=mix]{background:radial-gradient(circle at top,#5a4a00,#000 70%);background-size:auto;animation:none}
+button{background:#161616;border-color:#ffd60a55}
+button:hover{border-color:#ffd60a;background:#222}
+button.g{color:#ffd60a}
+.ttl{background:linear-gradient(90deg,#fff3a0,#ffd60a,#ffb800);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{background:linear-gradient(135deg,#ffe600,#ffb800);color:#000}
+.card,.row{background:linear-gradient(145deg,#1c1c1c,#080808)!important;border:2px solid #ffd60a;box-shadow:0 5px 0 #b8860b,inset 0 0 22px color-mix(in srgb,var(--g1) 40%,transparent)}
+.card:hover,.row:hover{background:linear-gradient(145deg,#2a2400,#0d0b00)!important}
+.o{background:#141414!important;border:2px solid #ffd60a!important;color:#fff!important;box-shadow:0 4px 0 #b8860b}
+.o.me{border-color:#fff!important;box-shadow:0 0 0 3px #ffd60a}
+.lv:not(.l2):not(.l3):not(.l4){background:#ffd60a;color:#000}
+.nx{background:linear-gradient(90deg,#ffe600,#ffb800)}
+select{background:#161616;color:#ffd60a;border:2px solid #ffd60a88}
+footer{color:#ffd60a;font-weight:700}
+body[data-c=game]{background:radial-gradient(circle at top,#4a1d96,#05000f 75%)}
+body[data-c=math]{background:linear-gradient(#0d3b40 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,#0d3b40 1px,transparent 1px) 0 0/34px 34px,#00090b}
+li.off{filter:grayscale(1);opacity:.55}
+.gy{color:#bbb;font-size:.85rem}
+#ob{position:fixed;top:0;left:0;right:0;z-index:20;background:#555;color:#fff;text-align:center;padding:8px;font-weight:700}
+button.kick{width:auto;margin:0;padding:4px 10px;font-size:.8rem;background:#d63a4f;border:none;color:#fff;border-radius:10px}
+.lbx{margin-top:18px;padding:12px;border:2px solid #ffd60a66;border-radius:18px;background:#000a}
+.lbh{font-weight:900;color:#ffd60a;font-size:1.1rem}
+.lbcd{display:block;font-weight:400;color:#ccc;font-size:.8rem}
+.lbt{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+button.tub{width:auto;flex:0 0 auto;margin:0;padding:6px 12px;font-size:.85rem;border-radius:20px}
+button.tub.on{background:#ffd60a;color:#000;font-weight:800}
+ul.lb li.me{outline:2px solid #ffd60a}
+#lg{position:fixed;top:8px;right:8px;z-index:30;display:flex;gap:4px}
+#lg button{width:auto;margin:0;padding:3px 9px;font-size:.72rem;border-radius:14px;font-weight:800}
+#lg button.on{background:#ffd60a;color:#000}
+.ver{margin-top:4px;font-size:.8rem;opacity:.7;direction:ltr;font-weight:400;color:#fff}
+[dir=ltr] .nm,[dir=ltr] .row{text-align:left}
+[dir=ltr] .nx{transform-origin:left}
+[dir=ltr] ul.lb li::before{inset:0 auto 0 0}
+body[data-c=nahw]{background:radial-gradient(circle at top,#7a1f10,#120302 75%)}
+body[data-c=imla]{background:repeating-linear-gradient(#0d2f3a 0 1px,transparent 1px 34px),#02090c}
+textarea{width:100%;padding:12px;border-radius:14px;border:2px solid #ffffff22;font:inherit;font-size:1.05rem;background:#fff;color:#111;resize:vertical;margin:6px 0}
+.card.on{outline:3px solid #ffd60a;background:#2a2400!important}
+body[data-c=ask]{background:radial-gradient(circle at top,#3b2a7a,#07040f 75%)}
+#chg{width:22px;height:22px;padding:0;margin:0 8px;border-radius:50%;background:#ffd60a;color:#000;font-weight:900;font-size:.8rem;border:none;vertical-align:middle}
+#chgm{position:fixed;inset:0;background:#000c;z-index:40;display:flex;align-items:center;justify-content:center;padding:16px}
+.chgb{background:#111;border:2px solid #ffd60a;border-radius:18px;max-width:420px;width:100%;max-height:80vh;overflow:auto;padding:16px;text-align:start;color:#fff}
+.chgv{margin:14px 0 4px;font-weight:900;color:#ffd60a}
+.chgi{margin:3px 0;font-size:.95rem}
+body[data-c=uq]{background:radial-gradient(circle at top,#0b6e74,#02100f 75%)}
+</style></head><body><div id="bg"></div><div id="lg"><button id="lar" onclick="setLang('ar')">AR</button><button id="len" onclick="setLang('en')">EN</button></div><div id="app"></div><footer>صنع بواسطة مؤيد القرني❤️<div class="ver"><span id="vn">V:1.33</span><button id="chg" onclick="showChg()">?</button></div></footer>
+<script>
+let lang=(()=>{try{return localStorage.lang=='en'?'en':'ar'}catch(e){return 'ar'}})();
+const L=[[25,'مكرر'],[50,'مُش بطال!'],[75,'دافور!'],[100,'G.O.A.T']];
+const C={gen:'أسئلة معلومات عامة',geo:'أسئلة جغرافيا',islam:'أسئلة في الدين الإسلامي',foot:'كرة القدم',game:'القيمينق',math:'الرياضيات',nahw:'النحو',imla:'الإملاء',ask:'اسأل أنت وهم يجاوبون',uq:'أسئلة اللاعبين',mix:'جميع المجالات (ميكس)'};
+// صيغة السؤال: [النص, المستوى 1-4, الإجابة الصحيحة, ...إجابات خاطئة] — زِد أسئلتك هنا
+const Q={
+gen:[["كم عدد أيام الأسبوع؟",1,"7","5","6"],["ما أكبر كوكب في المجموعة الشمسية؟",1,"المشتري","زحل","الأرض"],["ما الغاز الذي نتنفسه ليبقينا أحياء؟",1,"الأكسجين","النيتروجين","الهيليوم"],["من مخترع المصباح الكهربائي؟",2,"توماس إديسون","نيكولا تسلا","غراهام بيل"],["في أي سنة بدأت الحرب العالمية الثانية؟",2,"1939","1914","1945"],["ما أسرع حيوان بري؟",2,"الفهد","الأسد","الحصان"],["ما العنصر الكيميائي ورمزه Au؟",3,"الذهب","الفضة","الألمنيوم","النحاس"],["كم عدد عظام جسم الإنسان البالغ؟",3,"206","180","250","300"],["ما أصغر عظمة في جسم الإنسان؟",4,"الركاب","السندان","المطرقة"]],
+geo:[["ما عاصمة السعودية؟",1,"الرياض","جدة","مكة"],["ما عاصمة الإمارات؟",1,"أبوظبي","دبي","الشارقة"],["ما أكبر قارة بالمساحة؟",1,"آسيا","أفريقيا","أوروبا"],["ما أكبر دولة بالمساحة؟",1,"روسيا","كندا","الصين"],["ما عاصمة أستراليا؟",2,"كانبيرا","سيدني","ملبورن"],["ما عاصمة كازاخستان؟",3,"أستانا","ألماتي","بيشكك","طشقند"],["أي دولة تضم أكبر عدد من الجزر؟",3,"السويد","إندونيسيا","اليابان","الفلبين"],["ما أعمق بحيرة في العالم؟",4,"بايكال","فيكتوريا","تنجانيقا"],["ما عاصمة بوتان؟",4,"تيمفو","كاتماندو","دكا","كولومبو"]],
+islam:[["كم عدد أركان الإسلام؟",1,"5","4","6"],["ما أول سورة في المصحف؟",1,"الفاتحة","البقرة","الإخلاص"],["من هو أول الخلفاء الراشدين؟",1,"أبو بكر الصديق","عمر بن الخطاب","علي بن أبي طالب"],["ما أطول سورة في القرآن؟",2,"البقرة","آل عمران","النساء"],["كم عدد سور القرآن الكريم؟",2,"114","110","120"],["من هو النبي الملقب بالخليل؟",2,"إبراهيم","موسى","عيسى"],["في أي غزوة كُسرت رباعية النبي ﷺ؟",3,"أحد","بدر","الخندق","حنين"],["ما السورة التي لا تبدأ بالبسملة؟",3,"التوبة","الأنفال","يونس"],["كم عدد الأنبياء المذكورين بالاسم في القرآن؟",4,"25","20","30","24"]],
+foot:[["كم عدد لاعبي الفريق داخل الملعب؟",1,"11","10","9"],["من فاز بكأس العالم 2022؟",1,"الأرجنتين","فرنسا","البرازيل"],["أي نادٍ يلقب بالميرينغي؟",2,"ريال مدريد","برشلونة","أتلتيكو مدريد"],["أي دولة استضافت كأس العالم 2010؟",2,"جنوب أفريقيا","البرازيل","ألمانيا"],["من أكثر لاعب تتويجًا بالكرة الذهبية؟",2,"ليونيل ميسي","كريستيانو رونالدو","ميشيل بلاتيني"],["كم مرة فازت البرازيل بكأس العالم؟",3,"5","4","6","3"],["ما اسم ملعب نادي ليفربول؟",3,"أنفيلد","أولد ترافورد","الاتحاد"],["من هو الهداف التاريخي لكأس العالم؟",3,"ميروسلاف كلوزه","رونالدو","ميسي","بيليه"],["من فاز بأول كأس عالم عام 1930؟",4,"الأوروغواي","الأرجنتين","البرازيل","إيطاليا"]]};
+
+Object.values(Q).flat().forEach(q=>{if(q[1]==4)q[1]=3});
+Q.gen.push(["كم عدد الألوان الأساسية في قوس قزح؟",1,"7","6","8"],["ما الكوكب الأحمر؟",1,"المريخ","الزهرة","عطارد"],["ما لغة البرمجة التي ابتكرها جيدو فان روسم؟",2,"بايثون","جافا","روبي"],["كم عدد القلوب عند الأخطبوط؟",2,"3","1","2"],["ما أكبر عضو في جسم الإنسان؟",2,"الجلد","الكبد","الرئة"],["من رسم لوحة العشاء الأخير؟",3,"ليوناردو دافنشي","مايكل أنجلو","رافائيل"],["ما اسم أول إنسان وصل إلى الفضاء؟",3,"يوري غاغارين","نيل أرمسترونغ","ألان شيبرد"],["ما الرقم الذري للتنغستن؟",4,"74","72","76","78"],["من العالم الذي وضع نظرية عدم الاكتمال؟",4,"كورت غودل","ألان تورينغ","ديفيد هيلبرت","برتراند راسل"],["ما أصغر قمري المريخ؟",4,"ديموس","فوبوس","إيو"],["في أي سنة نُشر كتاب «أصل الأنواع»؟",4,"1859","1871","1844","1865"],["ما عاصمة إمبراطورية الأزتك؟",4,"تينوختيتلان","كوسكو","تيوتيهواكان"],["من أول من نال نوبل في مجالين علميين مختلفين؟",4,"ماري كوري","لينوس بولينغ","ألبرت أينشتاين"]);
+Q.geo.push(["ما أكبر محيط في العالم؟",1,"الهادئ","الأطلسي","الهندي"],["في أي قارة تقع مصر؟",1,"أفريقيا","آسيا","أوروبا"],["ما عاصمة اليابان؟",2,"طوكيو","كيوتو","أوساكا"],["ما أطول سلسلة جبال في العالم؟",2,"الأنديز","الهيمالايا","الروكي"],["ما عاصمة تركيا؟",2,"أنقرة","إسطنبول","إزمير"],["ما أصغر دولة في العالم مساحة؟",3,"الفاتيكان","موناكو","سان مارينو"],["ما أعلى شلال في العالم؟",3,"شلال أنجل","نياغارا","فيكتوريا"],["ما عاصمة ملاوي؟",4,"ليلونغوي","بلانتير","لوساكا","هراري"],["ما عاصمة كيريباتي؟",4,"جنوب تاراوا","ماجورو","فونافوتي","فايتوبو"],["أي دولة لديها أكبر عدد من المناطق الزمنية شاملة أقاليمها؟",4,"فرنسا","روسيا","الولايات المتحدة"],["ما البحر الذي لا تحده أي يابسة؟",4,"سارغاسو","الصين الجنوبي","العرب"]);
+Q.islam.push(["كم عدد الصلوات المفروضة في اليوم؟",1,"5","3","6"],["في أي شهر يصوم المسلمون؟",1,"رمضان","شعبان","رجب"],["ما اسم أم النبي محمد ﷺ؟",2,"آمنة بنت وهب","خديجة بنت خويلد","حليمة السعدية"],["كم عدد أجزاء القرآن الكريم؟",2,"30","20","40"],["ما أول مسجد بُني في الإسلام؟",2,"مسجد قباء","المسجد النبوي","المسجد الأقصى"],["من الصحابي الملقب بسيف الله المسلول؟",3,"خالد بن الوليد","حمزة بن عبد المطلب","الزبير بن العوام"],["ما السورة التي سُميت قلب القرآن؟",3,"يس","الرحمن","الكهف"],["كم مرة ذُكر اسم محمد ﷺ صراحةً في القرآن؟",4,"4","5","3","2"],["من الصحابي الوحيد المذكور اسمه صراحةً في القرآن؟",4,"زيد بن حارثة","أبو بكر","عمر بن الخطاب","بلال"],["ما السورة التي وردت فيها البسملة مرتين؟",4,"النمل","التوبة","الفاتحة"],["كم عدد آيات سورة البقرة؟",4,"286","200","287","285"],["ما اسم والد النبي إبراهيم عليه السلام في القرآن؟",4,"آزر","تارخ","عمران"]);
+Q.foot.push(["ما لون بطاقة الطرد؟",1,"الحمراء","الصفراء","الزرقاء"],["كم مدة المباراة الرسمية بالدقائق؟",1,"90","80","100"],["أي دولة فازت بكأس العالم 2014؟",2,"ألمانيا","الأرجنتين","هولندا"],["من هداف دوري أبطال أوروبا التاريخي؟",2,"كريستيانو رونالدو","ميسي","راؤول"],["أي نادٍ يلقب بالسيدة العجوز؟",2,"يوفنتوس","ميلان","روما"],["من فاز بكأس آسيا 2019؟",3,"قطر","اليابان","السعودية"],["أي نادٍ فاز بدوري الأبطال 2005 بعد التأخر 3-0؟",3,"ليفربول","ميلان","برشلونة"],["من هداف كأس العالم 2022؟",3,"كيليان مبابي","ميسي","جيرو"],["من سجل هدف الفوز لإسبانيا في نهائي 2010؟",4,"أندريس إنييستا","تشافي","فيرناندو توريس"],["من سجل أسرع هاتريك في الدوري الإنجليزي؟",4,"ساديو ماني","أغويرو","هنري"],["في أي عام فازت الدنمارك بكأس أوروبا؟",4,"1992","1988","1996","2004"],["من أصغر لاعب سجل هدفًا في كأس العالم؟",4,"بيليه","مبابي","ميسي"],["أي نادٍ فاز بأول نسخة من دوري أبطال أوروبا؟",4,"ريال مدريد","ميلان","بنفيكا","ستاد ريمس"]);
+Q.foot.push(["أي منتخب يلقب بالسيليساو؟",1,"البرازيل","الأرجنتين","كولومبيا"],["من يلقب بالفرعون المصري؟",1,"محمد صلاح","محمد النني","تريزيغيه"],["في أي دولة يقع نادي برشلونة؟",1,"إسبانيا","إيطاليا","البرتغال"],["كم شوطًا في المباراة العادية؟",1,"2","3","4"],["ما لون قميص البرازيل الأساسي؟",1,"الأصفر","الأخضر","الأزرق"],["أي نادٍ يلعب في سانتياغو برنابيو؟",1,"ريال مدريد","برشلونة","أتلتيكو مدريد"],["من فاز بكأس العالم 2018؟",1,"فرنسا","كرواتيا","بلجيكا"],["كم نقطة للفوز في الدوري؟",1,"3","2","1"],["أي لاعب يرتدي رقم 10 ويقود الأرجنتين؟",1,"ليونيل ميسي","دي ماريا","مارتينيز"],["أي نادٍ سعودي يلقب بالزعيم؟",1,"الهلال","النصر","الاتحاد"],["أي نادٍ سعودي يلقب بالعالمي؟",1,"النصر","الهلال","الأهلي"],["من تستضيف كأس العالم 2026 مع كندا والمكسيك؟",1,"الولايات المتحدة","البرازيل","إسبانيا"],
+["من فاز بكأس العالم 2006؟",2,"إيطاليا","فرنسا","ألمانيا"],["من فاز بكأس العالم 2002؟",2,"البرازيل","ألمانيا","تركيا"],["من فاز بكأس أمم أوروبا 2016؟",2,"البرتغال","فرنسا","ألمانيا"],["من فاز بكأس أمم أوروبا 2020؟",2,"إيطاليا","إنجلترا","إسبانيا"],["من مدرب الأرجنتين في مونديال 2022؟",2,"ليونيل سكالوني","ماركو بيلسا","دييغو سيميوني"],["من فاز بالكرة الذهبية 2018؟",2,"لوكا مودريتش","مبابي","غريزمان"],["من فاز بالكرة الذهبية 2023؟",2,"ليونيل ميسي","هالاند","مبابي"],["أي نادٍ إنجليزي يلقب بالشياطين الحمر؟",2,"مانشستر يونايتد","ليفربول","أرسنال"],["أي نادٍ إيطالي يلقب بالروسونيري؟",2,"ميلان","إنتر","روما"],["أي منتخب عربي بلغ نصف نهائي مونديال 2022؟",2,"المغرب","السعودية","تونس"],["من فاز بكأس العالم للأندية 2023؟",2,"مانشستر سيتي","فلومينينسي","الأهلي المصري"],["في أي مدينة ملعب ويمبلي؟",2,"لندن","مانشستر","ليفربول"],["من فاز بكأس أمم أفريقيا 2022؟",2,"السنغال","مصر","الجزائر"],["أي نادٍ الأكثر تتويجًا بدوري أبطال أوروبا؟",2,"ريال مدريد","ميلان","ليفربول"],["أي نادٍ يلقب بالبلوغرانا؟",2,"برشلونة","فالنسيا","إشبيلية"],["من الهداف التاريخي لريال مدريد؟",2,"كريستيانو رونالدو","كريم بنزيما","راؤول"],["من فاز بالحذاء الذهبي الإنجليزي وهو عربي؟",2,"محمد صلاح","رياض محرز","ساديو ماني"],["أي منتخب يلقب بالأسود غير المروضة؟",2,"الكاميرون","السنغال","نيجيريا"],["من فاز بكأس العالم 1998؟",2,"فرنسا","البرازيل","إيطاليا"],["من فاز بدوري الأبطال 2019؟",2,"ليفربول","توتنهام","برشلونة"],
+["من فاز بكأس العالم 1994؟",3,"البرازيل","إيطاليا","السويد"],["من فاز بكأس العالم 1986؟",3,"الأرجنتين","ألمانيا الغربية","إنجلترا"],["من سجل هدف «يد الله»؟",3,"دييغو مارادونا","ميسي","رومارير"],["من فاز بالدوري الإنجليزي 2015-16 مفاجأة؟",3,"ليستر سيتي","توتنهام","وست هام"],["من مدرب مانشستر يونايتد 1986-2013؟",3,"أليكس فيرغسون","ماتيو بوسبي","ديفيد مويز"],["من الهداف التاريخي للدوري الإنجليزي؟",3,"آلن شيرر","واين روني","هاري كين"],["من فاز بكأس القارات 2017؟",3,"ألمانيا","تشيلي","البرتغال"],["من فاز بدوري الأبطال 2012 في ميونخ؟",3,"تشيلسي","ريال مدريد","ليفربول"],["من شاركت كوريا الجنوبية بتنظيم مونديال 2002؟",3,"اليابان","الصين","أستراليا"],["من هداف كأس العالم 2014؟",3,"خاميس رودريغيز","ميسي","مولر"],["من فاز بكأس آسيا 2015؟",3,"أستراليا","كوريا الجنوبية","اليابان"],["من فاز بخليجي 25 في البصرة؟",3,"العراق","عُمان","السعودية"],["من فاز بدوري أبطال آسيا 2019؟",3,"الهلال","النصر","الاتحاد"],["من فاز بكأس العالم للأندية 2022؟",3,"ريال مدريد","الهلال","فلامنغو"],["من مدرب المغرب في مونديال 2022؟",3,"وليد الركراكي","هيرفي رينارد","حليلوزيتش"],["كم هدفًا سجل ميسي في مونديال 2022؟",3,"7","5","8","6"],["من فاز بالدوري الإسباني 2020-21؟",3,"أتلتيكو مدريد","ريال مدريد","برشلونة"],["من أغلى لاعب في تاريخ الانتقالات؟",3,"نيمار","مبابي","كوتينيو"],["من حارس الأرجنتين في مونديال 2022؟",3,"إميليانو مارتينيز","فرانكو أرمانيي","رولي"],["أي نادٍ فاز بالثلاثية موسم 1998-99؟",3,"مانشستر يونايتد","أرسنال","ليفربول"],["من الهداف التاريخي للدوري الإسباني؟",3,"ليونيل ميسي","كريستيانو رونالدو","تيلمو زارا"],["أي دولة الأكثر تتويجًا بكأس أمم أفريقيا؟",3,"مصر","الكاميرون","غانا"],
+["من سجل هدف الفوز لألمانيا في نهائي 2014؟",4,"ماريو غوتسه","توماس مولر","كلوزه","شورله"],["من الحارس الوحيد الفائز بالكرة الذهبية؟",4,"ليف ياشين","دي خيا","مانويل نوير","بوفون"],["من فاز بكأس الاتحاد الأوروبي 2000 على أرسنال؟",4,"غلطة سراي","فالنسيا","بورتو"],["من أصغر لاعب شارك في الدوري الإنجليزي؟",4,"إيثان نوانيري","هارفي إليوت","هاري ويلسون"],["من سجل أسرع هدف في تاريخ المونديال؟",4,"هاكان شوكور","ديمبسي","كيم"],["من سجل 13 هدفًا في نسخة مونديال واحدة؟",4,"جوست فونتين","غيرد مولر","كلوزه","رونالدو"],["من أكثر لاعب خوضًا لمباريات كأس العالم؟",4,"ليونيل ميسي","لوثار ماتيوس","باولو مالديني"],["من فاز بكأس العالم لاعبًا ثم مدربًا؟",4,"ماريو زاغالو","يواخيم لوف","كارلو أنشيلوتي"],["من أدار نهائي مونديال 2022؟",4,"شيمون مارسينياك","ميخائيل أوليفر","أنتوني تايلور","فيليكس برايش"],["من سجل آخر ركلة لإيطاليا في نهائي 2006؟",4,"فابيو غروسو","توتي","بيرلو","دي روسي"],["من أول أفريقي يفوز بالكرة الذهبية؟",4,"جورج ويا","ساديو ماني","صامويل إيتو","دروغبا"],["في أي عام أُقيم أول مونديال للسيدات؟",4,"1991","1995","1987","1999"],["من الهداف التاريخي لكأس أمم أفريقيا؟",4,"صامويل إيتو","حسام حسن","دروغبا"],["كم هدفًا سجل كلوزه في المونديال؟",4,"16","15","14","13"],["ما نتيجة نهائي 2022 قبل الترجيح؟",4,"3-3","2-2","4-4","1-1"],["من أول من سجل هاتريك في نهائي مونديال؟",4,"جيف هيرست","بيليه","مبابي"],["من بطل الدوري الإنجليزي الممتاز 1992-93؟",4,"مانشستر يونايتد","بلاكبيرن","أستون فيلا","ليدز"],["ما اسم ملعب دورتموند؟",4,"سيغنال إيدونا بارك","أليانز أرينا","أولمبياشتادیون"],["من المدرب الأكثر فوزًا بدوري الأبطال؟",4,"كارلو أنشيلوتي","زيدان","فيرغسون","غوارديولا"],["من بطل كأس آسيا الأولى 1956؟",4,"كوريا الجنوبية","إيران","إسرائيل","الهند"],["من فاز بالكرة الذهبية 2024؟",4,"رودري","فينيسيوس","بيلينغهام"],["من الهداف التاريخي دوليًا؟",4,"كريستيانو رونالدو","علي دائي","ميسي"],["من هداف مونديال 2018؟",4,"هاري كين","مبابي","لوكاكو"],["من فاز بكأس العالم 1990؟",3,"ألمانيا الغربية","الأرجنتين","إيطاليا"]);
+// أسئلة مفتوحة (وضع الكتابة فقط): [النص,"o",[[مكرر 25],[مُش بطال 50],[دافور 75],[G.O.A.T 100]]]
+Q.foot.push(["اذكر لاعبًا كان في قائمة تشيلسي في 2023",'o',[["كانتي","ستيرلينغ","ماونت","إنزو فرنانديز","كوليبالي","ثياغو سيلفا","ميندي","هافرتز"],["فوفانا","كوكوريلا","جاكسون","ريس جيمس","تشيلويل","أزبيليكويتا","غالاغر","مودريك","فيليكس","نكونكو"],["بالمر","بروجا","كيبا","بادياشيل","أوباميانغ","غوستو","تشوكويميكا","تشالوبا"],["بيتينيلي","لويس هول","همفريز","داترو فوفانا","بيرغستروم","جيلكريست"]]],
+["اذكر لاعبًا من قائمة الأرجنتين الفائزة بمونديال 2022",'o',[["ميسي","دي ماريا","إميليانو مارتينيز","جوليان ألفاريز","لاوتارو مارتينيز","دي بول"],["ماك أليستر","إنزو فرنانديز","ديبالا","روميرو","أوتامندي","ليساندرو مارتينيز","مولينا","أكونيا","باريديس"],["تاغليافيكو","مونتييل","بيزيلا","كوريا","ألمادا","نيكولاس غونزاليس","باليسيوس","فوييث","أرماني"],["روللي","غيدو رودريغيز","أليخاندرو غوميز"]]],
+["اذكر لاعبًا عربيًا لعب في الدوري الإنجليزي الممتاز",'o',[["صلاح","محرز"],["النني","زياش","مرموش","بوفال","حجازي","المحمدي"],["تريزيغيه","شاماخ","عمرابط","صبحي","ميدو"],["الخزري","غالي"]]],
+["اذكر نادٍ فاز بدوري أبطال أوروبا",'o',[["ريال مدريد","برشلونة","ليفربول","بايرن ميونخ","ميلان"],["مانشستر يونايتد","تشيلسي","إنتر","مانشستر سيتي","يوفنتوس","باريس سان جيرمان","أياكس"],["بورتو","بنفيكا","دورتموند","مارسيليا","أستون فيلا","نوتنغهام فورست","هامبورغ"],["ستيوا بوخارست","ريد ستار","فينورد","أيندهوفن","سلتيك"]]],
+["اذكر لاعبًا سجل هدفًا في نهائي كأس العالم",'o',[["مبابي","ميسي","زيدان","بيليه","رونالدو","دي ماريا"],["غوتسه","إنييستا","غريزمان","بوغبا","ماتيراتسي","هيرست","بريمه","كيمبس"],["بيتي","بيريتشيتش","مولر","بريتنر","تارديلي","روسي","ألتوبيلي","فالدانو","جيرزينيو","كارلوس ألبرتو","فافا","زاغالو"],["غيجيا","شيافينو","بوشكاش","هلموت ران","زيتو","أمارلدو","بيرتوني"]]],
+["اذكر دولة فازت بكأس أمم أفريقيا",'o',[["مصر","الكاميرون","غانا","نيجيريا"],["الجزائر","كوت ديفوار","السنغال","تونس","المغرب"],["زامبيا","جنوب أفريقيا"],["السودان","إثيوبيا","الكونغو الديمقراطية","الكونغو برازافيل"]]]);
+Q.geo.push(["اذكر دولة عربية",'o',[["السعودية","مصر","الإمارات","قطر","الكويت"],["الأردن","العراق","سوريا","لبنان","المغرب","تونس","عمان","البحرين"],["الجزائر","ليبيا","اليمن","السودان","فلسطين"],["موريتانيا","الصومال","جيبوتي","جزر القمر"]]]);
+Q.islam.push(["اذكر نبيًا ذُكر في القرآن",'o',[["محمد","موسى","عيسى","إبراهيم","نوح","آدم","يوسف"],["يعقوب","إسحاق","إسماعيل","داود","سليمان","يونس","هود","صالح","لوط"],["أيوب","زكريا","يحيى","شعيب","إدريس"],["إلياس","اليسع","ذو الكفل"]]]);
+Q.gen.push(["اذكر عالمًا مشهورًا",'o',[["أينشتاين","نيوتن","داروين","تسلا","إديسون"],["غاليليو","باستور","كوري","هوكينغ","بور","فاراداي","مندل"],["بلانك","شرودنغر","هايزنبرغ","كيبلر","مندلييف","فاينمان","راذرفورد","فيرمي"],["كافنديش","نويثر","رامانوجان","غودل"]]]);
+const nz=s=>String(s).replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,'').replace(/^ال/,'').replace(/[\u00c0-\u024f]/g,c=>c.normalize('NFD').replace(/[\u0300-\u036f]/g,''));
+const okT=(a,c)=>{a=nz(a);c=nz(c);if(a==c)return true;if(/\d/.test(c))return false;for(let i=0;i+3<=a.length;i++)if(c.includes(a.slice(i,i+3)))return true;return false};
+const IMG='data:image/webp;base64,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';
+const logo=`<img class="logo" src="${IMG}" alt="M&S Quiz">`;
+const $=s=>document.querySelector(s),app=$('#app');
+const show=h=>app.innerHTML=h;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sh=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+let me='',cat='',peer,host,conns=[],isHost=true,G={},sel=0,ti,ttl,over=0,chosen=-1,mine='';
+
+function sName(){show(`${logo}<h2>ادخل اسمك</h2><input id="nm" maxlength="14" placeholder="اسمك" value="${esc(me)}"><button onclick="setName()">يلا ←</button>`)}
+function setName(){const v=$('#nm').value.trim();if(!v)return;me=v;sCat()}
+function sCat(){show(`${logo}<h2>أهلاً ${esc(me)}! اختر المجال</h2>`+Object.entries(C).filter(([k])=>!hid(k)).map(([k,v],i)=>`<button onclick="cat='${k}';sMode()">${i+1}. ${v}</button>`).join(''))}
+function sMode(){show(`<h2>${C[cat]}</h2><h3>وضع اللعب</h3><button onclick="single()">1. وحدك (Single Player)</button><button onclick="rand()">2. 1V1 ضد شخص عشوائي أونلاين</button><button onclick="room()">3. أنت و4 من أصحابك (ROOM)</button><button onclick="joinUI()">4. الانضمام إلى غرفة بالكود</button><button class="g" onclick="sCat()">رجوع</button>`)}
+const loading=t=>show(`${logo}<h3>${t}</h3>`);
+function err(t){show(`<h3>${t||'صار خطأ بالاتصال'}</h3><button onclick="cat?sMode():sName()">رجوع</button>`)}
+
+function mkHost(){isHost=true;over=0;conns=[];G={p:{host:{n:me,s:0,a:null}},i:-1,qs:[],S:{n:10,t:20,ty:0,at:2,gt:-1}}}
+function hostPeer(id,max,auto,taken){
+  mkHost();loading('جاري التجهيز...');
+  const pp=peer=new Peer(id,PCFG);
+  const rc2=()=>setTimeout(()=>{try{if(pp.disconnected&&!pp.destroyed)pp.reconnect()}catch(_){}},1500);
+  pp.on('error',e=>{if(e.type=='unavailable-id')return taken?taken():err();if(['network','socket-error','socket-closed','server-error'].includes(e.type)){rc2();return}err()});
+  pp.on('disconnected',rc2);
+  peer.on('open',lobby);
+  peer.on('connection',c=>{
+    let ok=0;
+    const rej=r=>{c.send({t:'X',r});setTimeout(()=>c.close(),300)};
+    c.on('data',m=>{
+      if(m.t=='hi'){
+        const nm=String(m.n).slice(0,14),k=Object.keys(G.p).find(k=>k!='host'&&G.p[k].off&&G.p[k].n==nm);
+        if(k){const q=G.p[k];clearTimeout(q.kt);q.off=0;delete G.p[k];G.p[c.peer]=q;conns.push(c);ok=1;if(G.i<0)lobby();else if(G.last)c.send(G.last);return}
+        if(G.i>=0)return rej('اللعبة بدأت بالفعل');
+        if(Object.keys(G.p).length-1>=max)return rej('الغرفة ممتلئة');
+        G.p[c.peer]={n:nm,s:0,a:null};conns.push(c);ok=1;lobby();if(auto&&conns.length>=max)begin()}
+      else if(m.t=='a'&&ok)ans(c.peer,m.k);
+      else if(m.t=='aa'&&ok)askAns(c.peer,String(m.a).slice(0,200));
+      else if(m.t=='bye'&&ok){const q=G.p[c.peer];if(q){clearTimeout(q.kt);delete G.p[c.peer]}conns=conns.filter(x=>x!=c);if(G.i<0)lobby();else sync()}});
+    c.on('close',()=>{conns=conns.filter(x=>x!=c);const q=G.p[c.peer];if(!q||q.off)return;q.off=Date.now();q.kt=setTimeout(()=>kick(c.peer),60000);if(G.i<0)lobby();else sync()});
+  });
+}
+function single(){mkHost();G.solo=1;begin()}
+function room(){const code=Math.random().toString(36).slice(2,6).toUpperCase();hostPeer('msq-'+code,7,false,room);G.code=code}
+function rand(){const id='msq-r-'+cat;hostPeer(id,1,true,()=>{peer.destroy();guest(id)})}
+function joinUI(){show(`<h2>كود الغرفة</h2><input id="cd" maxlength="4" placeholder="XXXX" style="text-transform:uppercase"><button onclick="guest('msq-'+$('#cd').value.trim().toUpperCase())">انضم</button><button class="g" onclick="sMode()">رجوع</button>`)}
+function guest(id){
+  isHost=false;over=0;loading('جاري الاتصال...');
+  peer=new Peer(undefined,PCFG);
+  peer.on('error',()=>err('ما لقينا الغرفة، تأكد من الكود'));
+  peer.on('open',()=>{const c=peer.connect(id);host=c;
+    c.on('open',()=>c.send({t:'hi',n:me}));
+    c.on('data',onMsg);
+    c.on('close',()=>{if(!over)err('انقطع الاتصال')})});
+}
+
+const board=()=>Object.values(G.p).map(p=>({n:p.n,s:p.s,g:p.g||0,ok:p.ok,d:p.a!==null,o:!!p.off,m:p.miss||0,bn:p.bn||0,k:(p.miss||0)>=3})).sort((a,b)=>b.s-a.s);
+const send=m=>{if('QREL'.includes(m.t)||m.t[0]=='A')G.last=m;conns.forEach(c=>c.open&&c.send(m));onMsg(m)};
+function lobby(){send({t:'L',names:Object.values(G.p).map(p=>({n:p.n,o:!!p.off})),code:G.code,c:cat,sum:C[cat]+' · '+G.S.n+' أسئلة · '+G.S.t+' ث · '+(G.S.ty?'كتابة ('+G.S.at+' محاولات)':'اختيارات')+' · G.O.A.T: '+(G.S.gt<0?'تلقائي':G.S.gt)})}
+function begin(){if(cat=='ask')return askStart();
+  if(cat=='uq'&&!G.uqOK)return uqLoad().then(()=>{if(UQ.length<3){alert(tt('ما فيه أسئلة كافية لسا في مجال أسئلة اللاعبين — اكتب أسئلتك!'));return}G.uqOK=1;begin();G.uqOK=0});
+  over=0;Object.values(G.p).forEach(p=>{p.s=0;p.miss=0});
+  const pool=(cat=='mix'?Object.values(Q).flat():cat=='uq'?UQ:Q[cat]).map(qx).filter(Boolean);
+  G.qs=pickQs(pool,G.S.n).map(q=>{if(q[1]=='o')return{t:q[0],l:0,o:[],k:-1,open:q[2],a:q[2].map(t=>t[0]).join(' · ')};const o=sh(q.slice(2));return{t:q[0],l:q[1],o,k:o.indexOf(q[2]),a:q[2],st:q.st,by:q.by}});
+  G.i=-1;nxt()}
+function nxt(){
+  G.i++;G.res=0;
+  if(G.i>=G.qs.length){over=1;return send({t:'E',sc:board()})}
+  Object.values(G.p).forEach(p=>{p.a=null;p.tr=0;p.ok=0;p.g=0;p.bn=0});G.fast=null;
+  const q=G.qs[G.i];
+  send({t:'Q',n:G.i+1,tot:G.qs.length,q:q.t,o:G.S.ty?[]:q.o,l:q.l,d:G.S.t,ty:G.S.ty,by:q.by});
+  G.qt=Date.now();G.tm=setTimeout(res,G.S.t*1000);if(G.p.bot)G.bt=setTimeout(botMove,botDelay())}
+function ans(id,k){
+  const p=G.p[id],q=G.qs[G.i];
+  if(!p||!q||p.a!==null||G.res)return;
+  const lv=G.S.ty?(q.open?tierOf(k,q.open):(q.st?stT(k,q.a,q.st):okT(k,q.a))?q.l:0):(k==q.k?q.l:0);
+  const to=x=>id=='host'?onMsg(x):conns.find(c=>c.peer==id)?.send(x);
+  if(G.S.ty&&!lv){p.tr=(p.tr||0)+1;if(p.tr<G.S.at){to({t:'F',l:G.S.at-p.tr});return}}
+  p.a=k;p.ok=lv>0;p.g=lv?L[lv-1][0]:0;if(lv)p.s+=L[lv-1][0];
+  const bn=lv?fastBonus(id,p):0;
+  to({t:'V',ok:lv>0,p:lv?L[lv-1][0]:0,lv,b:bn});
+  if(allDone())res()}
+const fastBonus=(id,p)=>{
+  if(Object.keys(G.p).length<2){if(Date.now()-G.qt>G.S.t*1000/3)return 0}  // لعب فردي: بونص لو جاوبت صح في أول ثلث من وقت السؤال
+  else if(G.fast)return 0;
+  G.fast=id;p.bn=10;p.s+=10;return 10};
+const allDone=()=>Object.values(G.p).every(p=>p.off||p.a!==null);
+function sync(){if(G.i>=0&&!G.res&&G.qs[G.i]&&allDone())res()}
+function leaveLobby(){
+  if(isHost){
+    if(!confirm(tt('تبي تغلق الغرفة؟ بيطلع كل اللاعبين')))return;
+    conns.forEach(c=>{try{c.send({t:'X',r:'المضيف أغلق الغرفة'})}catch(e){}});
+    const pr=peer;setTimeout(()=>{try{pr.destroy()}catch(e){}},600);
+  }else{
+    over=1;clearInterval(rtm);roff=0;const b=$('#ob');if(b)b.remove();
+    try{host.send({t:'bye'})}catch(e){}
+    const pr=peer;setTimeout(()=>{try{pr.destroy()}catch(e){}},400);
+  }
+  clearTimeout(G.tm);clearTimeout(G.bt);conns=[];lastL=null;inLobby=0;sCat()}
+function kickP(b){
+  const i=+b.dataset.i,id=Object.keys(G.p)[i],q=G.p[id];
+  if(!isHost||!q||id=='host'||q.n!=b.dataset.n)return;
+  const c=conns.find(c=>c.peer==id);
+  clearTimeout(q.kt);delete G.p[id];
+  if(c){conns=conns.filter(x=>x!=c);try{c.send({t:'X',r:'طردك المضيف من الغرفة'})}catch(e){}setTimeout(()=>c.close(),500)}
+  if(G.i<0)lobby();else sync()}
+function kick(id){const q=G.p[id];if(!q||!q.off)return;delete G.p[id];if(G.i<0)lobby();else sync()}
+function res(){
+  if(G.res)return;G.res=1;clearTimeout(G.tm);clearTimeout(G.bt);
+  Object.keys(G.p).forEach(id=>{const q=G.p[id];if(id!='host'&&!q.off)q.miss=q.a===null?(q.miss||0)+1:0});
+  send({t:'R',k:G.qs[G.i].k,a:G.qs[G.i].a,l:G.qs[G.i].l,op:!!G.qs[G.i].open,sc:board()});
+  Object.keys(G.p).forEach(id=>{const q=G.p[id];if(id!='host'&&q.miss>=3){const c=conns.find(c=>c.peer==id);delete G.p[id];if(c){conns=conns.filter(x=>x!=c);try{c.send({t:'X',r:'تم طردك من الغرفة لأنك ما جاوبت 3 أسئلة متتالية'})}catch(e){}setTimeout(()=>c.close(),500)}}});
+  setTimeout(nxt,3000)}
+function pick(k){
+  if(sel)return;sel=1;chosen=k;$('#o'+k).classList.add('me');
+  isHost?ans('host',k):host.send({t:'a',k})}
+const tierOf=(a,T)=>{a=nz(a);if(a.length<3)return 0;const N=T.flatMap((t,i)=>t.map(x=>[nz(x),i+1])),f=g=>{const r=N.find(g);return r?r[1]:0};
+  return f(n=>n[0]==a)||f(n=>n[0].includes(a)||a.includes(n[0]))||f(n=>{for(let i=0;i+3<=a.length;i++)if(n[0].includes(a.slice(i,i+3)))return true;return false})};
+function fx(l){
+  const K=['#7dff8a','#33d1ff','#ffa133','#ffcc33'][l-1],body=document.body;
+  const add=(c,st)=>{const e=document.createElement('div');e.className=c;e.style.cssText=st||'';body.appendChild(e);setTimeout(()=>e.remove(),2300);return e};
+  add('pts',`color:${K};font-size:${[1.6,2.2,3,4.2][l-1]}rem`).textContent='+'+L[l-1][0]+(l==4?' 🐐🔥':'');
+  const ok=document.querySelector('.o.ok');if(ok)ok.style.boxShadow=`0 0 ${[10,20,35,60][l-1]}px ${K}`;
+  if(l>=2)add('flash',`background:radial-gradient(circle,${K}66,transparent 70%)`);
+  for(let i=0;i<[0,12,35,140][l-1];i++){const a=Math.random()*6.28,d=100+Math.random()*(l==4?420:250);add('pc',`background:hsl(${Math.random()*360},90%,60%);--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+120}px`)}
+  if(l==4){add('flash','background:radial-gradient(circle,#ffcc33aa,transparent 75%)');app.classList.add('shake');setTimeout(()=>app.classList.remove('shake'),1600)}
+}
+let ac;
+document.addEventListener('click',()=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}},{once:true});
+function tone(f,t0,d,v,ty){const T=ac.currentTime+t0,o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(0.0001,T);g.gain.linearRampToValueAtTime(v,T+.02);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(ac.destination);o.start(T);o.stop(T+d+.05)}
+function snd(l){try{
+  ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();
+  const P=[[[880,0,.15]],[[660,0,.15],[880,.15,.2]],[[523,0,.18],[659,.18,.18],[784,.36,.3]],[[523,0,.2],[659,.2,.2],[784,.4,.2],[1047,.6,.25],[784,.85,.2],[1047,1.05,.2],[1319,1.25,.8]]][l-1];
+  const V=[.12,.25,.45,.9][l-1],Y=['sine','sine','triangle','square'][l-1];
+  P.forEach(n=>{tone(n[0],n[1],n[2],V,Y);if(l==4)tone(n[0]/2,n[1],n[2],V*.6,'sawtooth')});
+  const vb=[0,0,150,[400,80,400,80,700]][l-1];if(vb&&navigator.vibrate)navigator.vibrate(vb)
+}catch(e){}}
+function shareRoom(c){const u=location.href.split('#')[0]+'#r='+c,t=tt('تعال العب معي M&S Quiz! ادخل الغرفة: ');
+  if(navigator.share)navigator.share({title:'M&S Quiz',text:t,url:u}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(t+u).then(()=>alert(tt('تم نسخ رابط الغرفة ✅')),()=>prompt(tt('انسخ الرابط'),u));
+  else prompt(tt('انسخ الرابط'),u)}
+function sJoin(c){show(`${logo}<h2>🎮 دعوة للانضمام إلى الغرفة</h2><p class="code">${c}</p><h3>ادخل اسمك للانضمام</h3><input id="nm" maxlength="14" placeholder="اسمك"><button onclick="joinGo('${c}')">انضم الآن ←</button>`)}
+function joinGo(c){const v=$('#nm').value.trim();if(!v)return;me=v;guest('msq-'+c)}
+function fb(l){sel=0;const e=$('#tx');if(e){e.disabled=0;e.value='';e.focus()}const f=$('#fb');if(f)f.textContent='❌ غلط! باقي '+l+' محاولة'}
+function sub(){const v=$('#tx').value.trim();if(!v||sel)return;sel=1;mine=v;$('#tx').disabled=1;isHost?ans('host',v):host.send({t:'a',k:v})}
+const ss=(k,arr)=>`<select onchange="set('${k}',this.value)">${arr.map(v=>`<option value="${v[0]}"${(k=='c'?cat==v[0]:G.S[k]==v[0])?' selected':''}>${v[1]}</option>`).join('')}</select>`;
+const setUI0=()=>`<p>المجال ${ss('c',Object.entries(C).filter(([k])=>!hid(k)))}</p><p>عدد الأسئلة ${ss('n',[5,10,15,20].map(x=>[x,x]))}</p><p>أسئلة G.O.A.T في الجولة ${ss('gt',[[-1,'تلقائي (1-2)'],[0,'بدون'],[1,1],[2,2],[3,3],[4,4],[5,5],[7,7],[10,10]])}</p><p>مدة السؤال (ثانية) ${ss('t',[10,20,30,45].map(x=>[x,x]))}</p><p>نوع الإجابة ${ss('ty',[[0,'اختيارات'],[1,'كتابة']])}</p>${G.S.ty?`<p>عدد المحاولات ${ss('at',[1,2,3,4].map(x=>[x,x]))}</p>`:''}`;
+function set(k,v){if(k=='c')cat=v;else G.S[k]=+v;lobby()}
+function rematch(){begin()}
+function toLobby(){Object.values(G.p).forEach(p=>{p.s=0;p.miss=0});G.i=-1;over=0;lobby()}
+const MED=['🥇','🥈','🥉'];
+const tbl=(sc,r)=>{const mx=Math.max(1,...sc.map(p=>p.s));return `<ul class="lb">${sc.map((p,i)=>`<li class="${p.o?'off':''}" style="--c:hsl(${(i*67+200)%360},85%,62%);--w:${p.s/mx*100}%;animation-delay:${i*.12}s"><span class="rk">${MED[i]||i+1}</span><span class="nm">${esc(p.n)}</span>${r?`<span class="st ${p.ok?'y':p.d?'n':'z'}">${p.ok?'✅ +'+p.g+(p.bn?' ⚡+'+p.bn:''):p.d?'❌ غلط':p.o?'⚪ غير متصل':p.k?'🚫 طُرد (3 أسئلة بدون إجابة)':'⏱ ما جاوب '+(p.m||0)+'/3'}</span>`:''}<b class="sc">${p.s}</b></li>`).join('')}</ul>`};
+const tbl0=sc=>`<ul>${sc.map((p,i)=>`<li><span>${i+1}. ${esc(p.n)}</span><b>${p.s}</b></li>`).join('')}</ul>`;
+function onMsg(m){
+  if(m.t=='L'&&m.c&&document.body.dataset.c!=m.c)setBg(m.c);
+  if(m.t=='L'){lastL=m;inLobby=1}
+  if(m.t=='Q')inLobby=0;
+  if(m.t=='L')show(`<h2>الغرفة</h2>${m.code?`<p>الكود: <b class="code">${m.code}</b></p><p>اعطه أصحابك (حد أقصى 8 لاعبين)</p><button onclick="shareRoom('${m.code}')">🔗 مشاركة رابط الغرفة</button>`:'<p>بانتظار الخصم...</p>'}<ul>${m.names.map((n,i)=>`<li class="${n.o?'off':''}"><span>${esc(n.n)}</span>${n.o?'<small class="gy">⚪ غير متصل</small>':''}${isHost&&m.code&&i>0?`<button class="kick" data-i="${i}" data-n="${esc(n.n)}" onclick="kickP(this)">🚫 طرد</button>`:''}</li>`).join('')}</ul>`+(isHost&&m.code?setUI()+`<button onclick="begin()">ابدأ اللعبة</button>`:'')+(m.code?'<p>'+m.sum+'</p>':'')+'<button class="g" onclick="leaveLobby()">🚪 خروج</button>');
+  if(m.t=='Q'){
+    sel=0;over=0;chosen=-1;mine='';ttl=m.d;clearInterval(ti);
+    show(`<div class="top"><span>${m.n}/${m.tot}</span><span id="tm">${m.d}</span><span class="lv l${m.l}">${m.l?L[m.l-1][1]+' · '+L[m.l-1][0]:'سؤال مفتوح: 25 ← 100'}</span></div><h3>${esc(m.q)}</h3>${m.by?`<p class="gy">✍️ ${esc(m.by)}</p>`:''}`+(m.ty?'<input id="tx" placeholder="اكتب إجابتك"><button onclick="sub()">إرسال</button><p id="fb"></p>':m.o.map((o,i)=>`<button class="o" id="o${i}" onclick="pick(${i})">${esc(o)}</button>`).join('')));
+    ti=setInterval(()=>{ttl--;const e=$('#tm');if(e)e.textContent=Math.max(ttl,0);if(ttl<=0)clearInterval(ti)},1000)}
+  if(m.t=='V'){sel=1;if(!$('#fb'))app.insertAdjacentHTML('beforeend','<p id="fb"></p>');$('#fb').textContent=m.ok?'✅ صح! +'+m.p+(m.b?' ⚡ بونص السرعة +'+m.b:''):'❌ إجابة غلط';const b=$('#o'+chosen);if(b)b.classList.add(m.ok?'ok':'no');if(m.ok){snd(m.lv);setTimeout(()=>fx(m.lv),50);if(m.b)try{tone(1568,.1,.25,.35,'triangle')}catch(e){}}}
+  if(m.t=='AW'){inLobby=0;if(isHost)askCompose(m);else show(`<div class="ttl">⏳ ${m.n}</div><p class="sub">المضيف يكتب السؤال التالي...</p>`+tbl(m.sc))}
+  if(m.t=='AQ'){inLobby=0;if(isHost)askPanel();else show(`<div class="top"><span>#${m.n}</span><span class="lv l${m.l}">${L[m.l-1][1]} · ${L[m.l-1][0]}</span></div><h3>${esc(m.q)}</h3><input id="aa" maxlength="200" placeholder="اكتب إجابتك"><button class="btn" onclick="askSubmit()">إرسال</button><p id="fb"></p>`)}
+  if(m.t=='AK'){const f=$('#fb');if(f)f.textContent='✅ تم إرسال إجابتك (تقدر تعدلها قبل ما المضيف يكشف)'}
+  if(m.t=='AR'){inLobby=0;show(`<div class="top"><span>#${m.n}</span><span class="lv l${m.l}">${L[m.l-1][1]} · ${L[m.l-1][0]}</span></div><h3>${esc(m.q)}</h3><ul class="lb">${m.rows.map((r,i)=>`<li style="--c:hsl(${(i*67+200)%360},85%,62%);--w:0%"><span class="nm">${esc(r.n)}<br><small class="gy">${r.d?esc(r.a):'—'}</small></span><span class="st ${r.ok?'y':r.d?'n':'z'}">${r.ok?'✅ +'+r.g+(r.bn?' ⚡+'+r.bn:''):r.d?'❌ غلط':'⏱ ما جاوب'}</span></li>`).join('')}</ul>`+tbl(m.sc)+(isHost?`<button class="btn" onclick="askNext()">➡ السؤال التالي</button><button class="g" onclick="askEnd()">🏁 إنهاء اللعبة</button>`:'<p class="sub">بانتظار المضيف...</p>'));const mr=m.rows.find(r=>r.n==me);if(!isHost&&mr&&mr.ok){snd(m.l);setTimeout(()=>fx(m.l),50)}}
+  if(m.t=='F')fb(m.l);
+  if(m.t=='R'){
+    clearInterval(ti);sel=1;
+    
+    if(chosen>=0&&chosen!=m.k)$('#o'+chosen).classList.add('no');
+    $('#o'+m.k)?$('#o'+m.k).classList.add('ok'):app.insertAdjacentHTML('beforeend','<p>'+(m.op?'أمثلة على إجابات صحيحة: ':'الإجابة الصحيحة: ')+'<b>'+esc(m.a)+'</b></p>');
+    app.insertAdjacentHTML('beforeend',tbl(m.sc,1)+'<div class="nx"></div>')}
+  if(m.t=='E'){
+    over=1;clearInterval(ti);
+    show(`${logo}<h2>🏆 النتيجة النهائية</h2>`+tbl(m.sc)+`${isHost?'<button onclick="rematch()">إعادة اللعبة بنفس الإعدادات</button>'+(G.code?'<button onclick="toLobby()">الرجوع للوبي (تغيير الإعدادات)</button>':''):'<p>بانتظار المضيف لإعادة اللعبة...</p>'}<button class="g" onclick="again()">خروج</button>`);if(isHost&&G.solo)lbEnd()}
+}
+function again(){try{peer&&peer.destroy()}catch(e){}conns=[];sCat()}
+Q.game=[["ما اسم لعبة البناء الشهيرة ذات المكعبات؟",1,"ماين كرافت","روبلوكس","فورتنايت"],["ما اسم أخو ماريو؟",1,"لويجي","بوزر","واريو"],["أي شركة صنعت بلايستيشن؟",1,"سوني","مايكروسوفت","نينتندو"],["أي شركة صنعت إكس بوكس؟",1,"مايكروسوفت","سوني","سيغا"],["ما اسم القنفذ الأزرق السريع؟",1,"سونيك","شادو","نكلز"],["أي لعبة فيها الكريبر؟",1,"ماين كرافت","فورتنايت","تيرايريا"],["ما اسم بطل سلسلة زيلدا؟",1,"لينك","زيلدا","غانون"],["ما اسم البوكيمون الأصفر الشهير؟",1,"بيكاتشو","تشارماندر","سكويرتل"],
+["أي شركة طورت لعبة زيلدا؟",2,"نينتندو","سيغا","كابكوم"],["ما اسم بطل سلسلة هالو؟",2,"ماستر شيف","ماركوس فينكس","دوم جاي"],["أي لعبة تضم مدينة ليبرتي سيتي وسان أندرياس؟",2,"جي تي أيه","ووتش دوغز","ساينتس رو"],["كم لاعبًا في الفريق الواحد بلعبة فالورانت؟",2,"5","4","6"],["ما اسم المدينة في لعبة سايبربانك 2077؟",2,"نايت سيتي","لوس سانتوس","نيو يورك"],["أي لعبة بطلها كراتوس؟",2,"غود أوف وور","ديابلو","دووم"],["من طوّر لعبة ذا لاست أوف أس؟",2,"نوتي دوغ","روكستار","فالف"],
+["في أي سنة صدرت النسخة الكاملة من ماين كرافت؟",3,"2011","2009","2013"],["ما اسم المدينة الغارقة في بايوشوك؟",3,"رابتشر","كولومبيا","سيتي 17"],["من بطل لعبة هاف لايف؟",3,"غوردون فريمان","آيزاك كلارك","جون مارستن"],["من طوّر لعبة ذا ويتشر 3؟",3,"سي دي بروجيكت ريد","بيثيسدا","بايوور"],["كم لاعبًا في المباراة الواحدة بببجي الأصلية؟",3,"100","50","150"],["على أي محرك تعمل فورتنايت؟",3,"أنريل إنجن","يونيتي","كراي إنجن"],["من فاز بلعبة العام 2023 في ذا غيم أووردز؟",3,"بالدرز غيت 3","زيلدا تيرز أوف ذا كينغدوم","ألان ويك 2"],["من بطل لعبة ذا ويتشر؟",3,"جيرالت","كيرا","فيسيميير"],
+["في أي سنة صدرت لعبة بونغ من أتاري؟",4,"1972","1975","1968","1980"],["من مبرمج لعبة تتريس الأصلية؟",4,"أليكسي باجيتنوف","هيديو كوجيما","ساتورو إيواتا"],["في أي لعبة توجد النار الأولى ولوثريك؟",4,"دارك سولز","إلدن رينغ","بلودبورن","سيكيرو"],["في أي سنة صدر أول بلايستيشن في اليابان؟",4,"1994","1995","1993","1996"],["من المبرمج الرئيسي للعبة دوم الأصلية؟",4,"جون كارماك","جون روميرو","سيد ماير"],["من طوّر لعبة سيكيرو؟",4,"فروم سوفتوير","كابكوم","ريمدي"],["كم عدد البوكيمونات في الجيل الأول؟",4,"151","150","149","152"],
+["اذكر لعبة فيديو شهيرة",'o',[["ماين كرافت","فورتنايت","ببجي","فيفا","جي تي أيه","كول أوف ديوتي","روبلوكس","ماريو"],["ذا ويتشر","زيلدا","فالورانت","أوفر ووتش","روكيت ليغ","أبكس ليجندز","ليج أوف ليجندز","سوبر سمش"],["دارك سولز","إلدن رينغ","سيكيرو","هولو نايت","سيلست","ستاردو فالي","ديابلو","هيدز"],["ديسكو إليسيوم","نير أوتوماتا","أوكامي","كونترول","أوتر وايلدز"]]]];
+Q.math=[["كم عدد أوجه المكعب؟",1,"6","8","12"],["كم عدد أضلاع المسدس؟",1,"6","5","8"],["ما أصغر عدد أولي؟",2,"2","1","3"],["كم مجموع زوايا المثلث؟",2,"180","360","90"],["ما قيمة π تقريبًا؟",2,"3.14","2.71","1.61"],["ما قيمة 5! (مضروب 5)؟",3,"120","60","24","720"],["ما قيمة الجذر التربيعي لـ 2 تقريبًا؟",3,"1.414","1.732","1.618"],["ما قيمة العدد e تقريبًا؟",3,"2.718","3.141","1.618"],["كم عدد الأعداد الأولية أقل من 100؟",4,"25","20","26","30"],["ما مجموع الأعداد من 1 إلى 100؟",4,"5050","5000","5100","4950"],["ما قيمة i² حيث i الوحدة التخيلية؟",4,"-1","1","i","0"],["ما مشتقة sin(x)؟",4,"cos(x)","-sin(x)","tan(x)"],["ما قيمة 0! (مضروب الصفر)؟",4,"1","0","غير معرّف"]];
+const rn=n=>1+Math.floor(Math.random()*n),LR=e=>(lang=='en'?'What is ':'كم ناتج ')+'\u2066'+e+'\u2069'+(lang=='en'?'?':'؟');
+function mq(l){let T,a;
+  if(l==1){const x=rn(20),y=rn(20),o=rn(3);if(o==1){T=LR(x+' + '+y);a=x+y}else if(o==2){T=LR(Math.max(x,y)+' − '+Math.min(x,y));a=Math.abs(x-y)}else{const u=rn(5),v=rn(5);T=LR(u+' × '+v);a=u*v}}
+  else if(l==2){const x=10+rn(80),y=10+rn(80),o=rn(3);if(o==1){T=LR(x+' + '+y);a=x+y}else if(o==2){T=LR(Math.max(x,y)+' − '+Math.min(x,y));a=Math.abs(x-y)}else{const u=rn(11)+1,v=rn(11)+1;T=LR(u+' × '+v);a=u*v}}
+  else if(l==3){const o=rn(4);if(o==1){const x=10+rn(15),y=2+rn(8);T=LR(x+' × '+y);a=x*y}else if(o==2){const b=rn(20)*20,c=[10,20,25,50][rn(4)-1];T=lang=='en'?'What is '+c+'% of '+b+'?':'كم يساوي '+c+'% من '+b+'؟';a=c*b/100}else if(o==3){const x=11+rn(14);T=LR(x+'²');a=x*x}else{const y=6+rn(10),x=12+rn(20);T=LR(x*y+' ÷ '+y);a=x}}
+  else{const o=rn(3);if(o==1){const x=31+rn(68),y=21+rn(78);T=LR(x+' × '+y);a=x*y}else if(o==2){const x=4+rn(12);T=LR(x+'³');a=x**3}else{const x=31+rn(68);T=LR('√'+x*x);a=x}}
+  const Wr=new Set();[1,-1,2,-2,10,-10,5,-5,rn(9)*10].forEach(d=>{const v=a+d;if(v>=0&&v!=a)Wr.add(v)});
+  const r=[T,l,String(a),...sh([...Wr]).slice(0,3).map(String)];r.ge=1;return r}
+for(let i=0;i<100;i++)Q.math.push(mq(1+i%4));
+// إعادة توزيع مستويات أسئلة G.O.A.T القديمة: ثلث إلى «مُش بطال» والباقي إلى «دافور»، ثم إضافة أسئلة G.O.A.T صعبة جدًا
+let k4=0;Object.values(Q).flat().forEach(q=>{if(q[1]==4)q[1]=q.g?3:(k4++%3==0?4:3)});
+Q.gen.push(["ما الكوكب القزم الذي زارته مركبة «داون» عام 2015؟",4,"سيريس","فيستا","بلوتو","إيريس"],["من أول امرأة تنال جائزة تورينغ؟",4,"فرانسيس ألين","غريس هوبر","باربرا ليسكوف","آدا لوفلايس"],["في أي عام اكتشف ج. ج. طومسون الإلكترون؟",4,"1897","1905","1911","1887"],["من رفض ميدالية فيلدز في الرياضيات عام 2006؟",4,"غريغوري بيرلمان","تيرينس تاو","أندرو وايلز","غريغوري مارغوليس"],["من مهندس الهرم المدرّج في سقارة؟",4,"إيمحتب","حم إيونو","سنموت"],["كم يبلغ قطر الأرض عند خط الاستواء بالكيلومتر؟",4,"12756","12742","12650","12870"],["من أول من وصف الدورة الدموية الصغرى (الرئوية)؟",4,"ابن النفيس","ابن سينا","الرازي","ويليام هارفي"]);
+Q.geo.push(["ما العاصمة السياسية لبوروندي؟",4,"جيتيغا","بوجومبورا","كيغالي","كامبالا"],["ما أعلى قمة في أوقيانوسيا؟",4,"بونتشاك جايا","كوسيوسكو","ماونت كوك","ويلهلم"],["ما العاصمة التشريعية لسريلانكا؟",4,"سري جاياواردنابورا كوتي","كولومبو","كاندي","غالي"],["أي دولة ليس لها عاصمة رسمية؟",4,"ناورو","بالاو","توفالو","ليختنشتاين"],["ما أعمق نقطة في المحيط الأطلسي؟",4,"خندق بورتوريكو","خندق رومانش","خندق تونغا","خندق جنوب ساندويتش"],["ما الدولة الوحيدة التي تقع في الأنصاف الأربعة للكرة الأرضية؟",4,"كيريباتي","إندونيسيا","الإكوادور","كينيا"],["ما العاصمة الدستورية لبوليفيا؟",4,"سوكري","لاباز","كوتشابامبا","سانتا كروز"]);
+Q.islam.push(["كم عدد السور التي تبدأ بالحروف المقطعة في القرآن؟",4,"29","27","28","30"],["ما السورة التي تبدأ بـ «حم عسق»؟",4,"الشورى","فصلت","الزخرف","غافر"],["في أي سورة ذُكر اسم «أحمد» صراحةً؟",4,"الصف","محمد","الفتح","آل عمران"],["من الصحابي الملقب بأمين هذه الأمة؟",4,"أبو عبيدة بن الجراح","خالد بن الوليد","عبدالرحمن بن عوف","سعد بن أبي وقاص"],["في أي سنة هجرية وقعت غزوة الخندق؟",4,"5","4","6","3"],["كم عدد الأحزاب في المصحف؟",4,"60","30","40","120"],["ما السورة التي تُلقّب بعروس القرآن؟",4,"الرحمن","يس","الواقعة","الملك"]);
+Q.foot.push(["من أول لاعب فاز بالكرة الذهبية؟",4,"ستانلي ماثيوز","ألفريدو دي ستيفانو","ريمون كوبا","ديني لو"],["في أي عام فاز نوتنغهام فورست بأول كأس أوروبية؟",4,"1979","1978","1980","1977"],["من سجل هدف الفوز لليونان في نهائي يورو 2004؟",4,"أنجيلوس خاريستياس","ثيودوروس زاغوراكيس","ديميتريس ديامانتيديس"],["كم هدفًا سجل بيليه في نهائيات كأس العالم؟",4,"12","14","10","13"],["من أدار نهائي مونديال 1966؟",4,"غوتفريد دينست","كين أستون","آرثر إليس"],["في أي عام تأسس الاتحاد الدولي لكرة القدم (فيفا)؟",4,"1904","1900","1912","1930"],["من مدرب اليونان بطلة يورو 2004؟",4,"أوتو ريهاغل","فابيو كابيلو","فيليبي سكولاري","جوس هيدينك"],["في أي ملعب أُقيم نهائي مونديال 1930؟",4,"سينتيناريو","ماراكانا","ويمبلي","أزتيكا"],["من سجل أول هدف في تاريخ كأس العالم؟",4,"لوسيان لوران","غييرمو ستابيلي","بيدرو كيا"],["من نال الحذاء الذهبي في مونديال 1982؟",4,"باولو روسي","زيكو","كارل-هاينز رومينيغه"],["من سجل أسرع هدف في تاريخ دوري أبطال أوروبا (10 ثوانٍ)؟",4,"روي ماكاي","ليفاندوفسكي","فرانك ريبيري","ديدييه دروغبا"]);
+Q.game.push(["في أي عام صدرت لعبة سبيس إنفيدرز؟",4,"1978","1972","1980","1982"],["من مصمم لعبة باك مان؟",4,"تورو إيواتاني","شيغيرو ميازاكي","نولان بوشنل"],["من طوّر لعبة ستالكر: ظل تشيرنوبل؟",4,"جي إس سي غيم وورلد","فور إيه غيمز","سي دي بروجيكت","كرايتك"],["في أي عام صدرت لعبة هاف لايف 2؟",4,"2004","2003","2005","2006"],["على أي محرك بُنيت لعبة دووم الأصلية؟",4,"id Tech 1","أنريل","سورس","كراي إنجن"],["في أي عام تأسست شركة فالف؟",4,"1996","1998","1994","2000"],["من بطل لعبة ديسكو إليسيوم؟",4,"هاري دو بوا","كيم كيتسوراغي","جيرالت"],["في أي عام صدرت لعبة زيلدا الأولى؟",4,"1986","1985","1987","1984"]);
+Q.math.push(["ما قيمة ζ(2) (دالة زيتا لريمان عند 2)؟",4,"π²/6","π/6","π²/3","π²/12"],["ما قيمة تكامل e^(−x²) من −∞ إلى +∞؟",4,"√π","π","2π","√(2π)"],["كم عدد الأعداد الأولية الأقل من 1000؟",4,"168","143","169","160"],["ما العدد التام (الكامل) الذي يلي 28؟",4,"496","120","336","512"],["ما مجموع مكعبات الأعداد من 1 إلى 10؟",4,"3025","3000","3125","2025"],["ما أصغر عدد موجب يقبل القسمة على كل الأعداد من 1 إلى 10؟",4,"2520","1260","5040","3600"],["كم عدد أقطار المضلع المنتظم ذي 20 ضلعًا؟",4,"170","180","190","160"],["ما قيمة 2^20؟",4,"1048576","1000000","1058576","1024000"],["ما قيمة e^(iπ) + 1؟",4,"0","1","-1","i"],["ما أول عدد على صورة 2^p − 1 (p أولي) وهو غير أولي؟",4,"2047","127","8191","511"]);
+const EM={gen:['💡','🧠','❓','🔬','📚'],geo:['🌍','🗺️','🧭','🏔️','✈️'],islam:['🕌','☪️','📖','🌙','✨'],foot:['⚽','🏆','🥅','👟','🎽'],game:['🎮','👾','🕹️','🏆','⚔️'],math:['➕','➗','✖️','📐','π'],nahw:['أ','ب','ت','📚','✍️'],imla:['ض','ظ','ة','✏️','📝'],ask:['🎤','❓','💬','📝','🤔'],uq:['🧑‍🤝‍🧑','✍️','❓','💡','🎯'],mix:['🎲','⭐','🎯','🎮','🔥'],def:['❓','⭐','🎮','💡','🏆']};
+function setBg(c){document.body.dataset.c=c||'';const E=EM[c]||EM.def;$('#bg').innerHTML=Array.from({length:16},(_,i)=>`<span style="left:${Math.random()*100}%;--s:${20+Math.random()*34}px;--d:${9+Math.random()*10}s;animation-delay:-${Math.random()*14}s">${E[i%E.length]}</span>`).join('')}
+const CC={gen:['💡','#6a4cff','#3a2bb0'],geo:['🌍','#0fa3b1','#145a8a'],islam:['🕌','#1e9e63','#0b5d3b'],foot:['⚽','#2fb344','#1b7f3b'],game:['🎮','#7b2cbf','#4361ee'],math:['🧮','#0fa3b1','#06a77d'],nahw:['📚','#e76f51','#9d0208'],imla:['✏️','#2a9d8f','#264653'],ask:['🎤','#7b2cbf','#4361ee'],uq:['🧑‍🤝‍🧑','#06a77d','#118ab2'],mix:['🎲','#ff4d6d','#f77f00']};
+function sName(){setBg('');show(`${logo}<div class="ttl">M&S QUIZ</div><p class="sub">تحدّى أصحابك وأثبت مين الأقوى! 🔥</p><input id="nm" maxlength="14" placeholder="✍️ اكتب اسمك هنا" value="${esc(me)}"><button class="btn" onclick="setName()">يلا نبدأ ←</button>`)}
+function sCat(){setBg('');show(`${logo}<div class="ttl">أهلاً ${esc(me)}! 👋</div><p class="sub">اختر المجال</p><div class="grid">`+Object.entries(C).filter(([k])=>!hid(k)).map(([k,v],i)=>`<button class="card${k=='mix'?' w':''}" style="--g1:${CC[k][1]};--g2:${CC[k][2]};animation-delay:${i*.08}s" onclick="cat='${k}';setBg('${k}');sMode()"><i>${CC[k][0]}</i>${v}</button>`).join('')+'</div><div id="lbMain"></div>');lbRender('lbMain',lbc)}
+function sMode(){show(`<div class="ttl">${CC[cat][0]} ${C[cat]}</div><p class="sub">اختر وضع اللعب</p>`+[['✍️','اكتب سؤالك','حد أقصى 5 أسئلة يوميًا','sUQ()','#ff9e00','#c9184a'],['🧍','وحدك','Single Player','sSolo()','#6a4cff','#3a2bb0'],['⚔️','1V1 أونلاين','ضد شخص عشوائي','rand()','#ff4d6d','#b5179e'],['👥','غرفة أصدقاء','حتى 8 لاعبين عبر كود','room()','#ff9e00','#f77f00'],['🤖','ضد الذكاء الاصطناعي','خصم كمبيوتر بثلاث مستويات','sAI()','#c77dff','#7b2cbf'],['🔑','انضم لغرفة','ادخل كود الغرفة','joinUI()','#06a77d','#0b6e4f']].filter(r=>cat=='ask'?/room|joinUI/.test(r[3]):cat=='uq'?/sUQ|sSolo|room|joinUI/.test(r[3]):!/sUQ/.test(r[3])).map((r,i)=>`<button class="row" style="--g1:${r[4]};--g2:${r[5]};animation-delay:${i*.08}s" onclick="${r[3]}"><i>${r[0]}</i><span><b>${r[1]}</b><small>${r[2]}</small></span></button>`).join('')+`<button class="g" onclick="sCat()">رجوع</button>`)}
+function sJoin(c){setBg('');show(`${logo}<div class="ttl">دعوة للغرفة 🎮</div><p class="code">${c}</p><p class="sub">ادخل اسمك للانضمام</p><input id="nm" maxlength="14" placeholder="✍️ اسمك"><button class="btn" onclick="joinGo('${c}')">انضم الآن ←</button>`)}
+// إعدادات الاتصال: STUN مجاني. للاتصال بين شبكات صعبة (بيانات الجوال/CGNAT) حط مفتاح TURN مجاني من metered.ca/tools/openrelay
+const TURN_KEY='';
+const PCFG={config:{iceServers:[{urls:['stun:stun.l.google.com:19302','stun:stun1.l.google.com:19302','stun:global.stun.twilio.com:3478']}]}};
+if(TURN_KEY)fetch('https://openrelayproject.metered.ca/api/v1/turn/credentials?apiKey='+TURN_KEY).then(r=>r.json()).then(j=>{if(Array.isArray(j))PCFG.config.iceServers.push(...j)}).catch(()=>{});
+const TIP='ما قدرنا نتصل بالغرفة. جرّب: ١) قفل الـ VPN ٢) غيّر بين الواي فاي وبيانات الجوال ٣) تأكد إن المضيف فاتح الصفحة، أو اطلب منه يسوي غرفة جديدة';
+let WL;
+async function wl(){try{if(navigator.wakeLock&&!document.hidden)WL=await navigator.wakeLock.request('screen')}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;wl();try{if(peer&&peer.disconnected&&!peer.destroyed)peer.reconnect()}catch(e){}});
+document.addEventListener('click',wl,{once:true});
+// ===== TOP 10 اليوم (اللعب الفردي فقط، لكل مجال لوحة مستقلة، تتجدد 12 منتصف الليل بتوقيت السعودية) =====
+// للترتيب العام بين كل اللاعبين: أنشئ Realtime Database في Firebase وحط رابطها هنا (مثال: 'https://اسم-مشروعك-default-rtdb.firebaseio.com')
+// وإذا تركته فاضي يشتغل الترتيب على جهاز اللاعب فقط.
+const LB_URL='https://ms-quiz-data-base-default-rtdb.firebaseio.com';
+let lbc='gen';
+const sday=()=>new Date(Date.now()+3*36e5).toISOString().slice(0,10);
+const lkey=n=>encodeURIComponent(n).replace(/\./g,'%2E');
+const LBN={gen:'عامة',geo:'جغرافيا',islam:'إسلامي',foot:'كرة قدم',game:'قيمينق',math:'رياضيات',nahw:'نحو',imla:'إملاء',uq:'اللاعبين',mix:'ميكس'};
+const cdTxt=()=>{const n=Date.now()+3*36e5,m=86400000-(n%86400000),f=x=>String(x).padStart(2,'0');return 'يتجدد بعد '+f(Math.floor(m/36e5))+':'+f(Math.floor(m/6e4)%60)+':'+f(Math.floor(m/1e3)%60)+' (12 منتصف الليل بتوقيت السعودية)'};
+setInterval(()=>document.querySelectorAll('.lbcd').forEach(e=>e.textContent=cdTxt()),1000);
+async function lbGet(c){
+  const d=sday();
+  if(LB_URL){const r=await fetch(`${LB_URL}/lb/${d}/${c}.json?orderBy=%22s%22&limitToLast=10`);const j=await r.json();return Object.values(j||{}).sort((a,b)=>b.s-a.s||a.t-b.t).slice(0,10)}
+  try{return JSON.parse(localStorage['msq_lb_'+d+'_'+c]||'[]')}catch(e){return[]}}
+async function lbPut(c,n,sc){
+  const d=sday();
+  if(LB_URL){const u=`${LB_URL}/lb/${d}/${c}/${lkey(n)}.json`,o=await(await fetch(u)).json();if(!o||o.s<sc)await fetch(u,{method:'PUT',body:JSON.stringify({n,s:sc,t:Date.now()})});return}
+  try{const k='msq_lb_'+d+'_'+c;let a=JSON.parse(localStorage[k]||'[]');const i=a.findIndex(x=>x.n==n);if(i<0)a.push({n,s:sc,t:Date.now()});else if(a[i].s<sc)a[i]={n,s:sc,t:Date.now()};localStorage[k]=JSON.stringify(a.sort((x,y)=>y.s-x.s||x.t-y.t).slice(0,10))}catch(e){}}
+const lbBox=(id,c,tabs)=>`<div class="lbx"><div class="lbh">🏆 TOP 10 اليوم${tabs?'':' — '+C[c]}<span class="lbcd">${cdTxt()}</span></div>${tabs?`<div class="lbt">${Object.keys(LBN).filter(k=>!hid(k)).map(k=>`<button class="tub${k==c?' on':''}" onclick="lbRender('${id}','${k}',1)">${LBN[k]}</button>`).join('')}</div>`:''}<div id="${id}-l"><p class="sub">...</p></div>${LB_URL?'':'<small class="gy">📱 الترتيب على جهازك فقط</small>'}</div>`;
+async function lbRender(id,c,tabs=1){
+  const e=$('#'+id);if(!e)return;lbc=c;e.innerHTML=lbBox(id,c,tabs);
+  let a;try{a=await lbGet(c)}catch(x){const l=$('#'+id+'-l');if(l)l.innerHTML='<p class="sub">تعذّر تحميل الترتيب</p>';return}
+  const l=$('#'+id+'-l');if(!l)return;const mx=Math.max(1,...a.map(p=>p.s));
+  l.innerHTML=a.length?`<ul class="lb">${a.map((p,i)=>`<li class="${p.n==me?'me':''}" style="--c:hsl(${(i*67+200)%360},85%,62%);--w:${p.s/mx*100}%;animation-delay:${i*.08}s"><span class="rk">${MED[i]||i+1}</span><span class="nm">${esc(p.n)}</span><b class="sc">${p.s}</b></li>`).join('')}</ul>`:'<p class="sub">ما فيه أحد لسا — كن الأول! 🥇</p>'}
+function sSolo(){show(`<div class="ttl">${CC[cat][0]} ${C[cat]}</div><p class="sub">وضع Single Player</p><button class="btn" onclick="single()">▶ ابدأ اللعب</button><div id="lbSolo"></div><button class="g" onclick="sMode()">رجوع</button>`);lbRender('lbSolo',cat,0)}
+async function lbEnd(){
+  app.insertAdjacentHTML('beforeend','<div id="lbE"></div>');
+  const sc=G.p.host.s;if(sc>0)try{await lbPut(cat,me,sc)}catch(e){}
+  lbRender('lbE',cat,0)}
+// تركيب أسئلة الجولة: G.O.A.T مرة إلى مرتين، ودافور مرتين إلى ثلاث (لجولة من 10 أسئلة، وتتناسب مع العدد الآخر)، والباقي من الأسهل
+function pickQs(pool,n){
+  const P=sh(pool.filter(q=>G.S.ty||q[1]!='o')),g=P.filter(q=>q[1]==4),d=P.filter(q=>q[1]==3),f=P.filter(q=>q[1]!=4&&q[1]!=3);
+  const rr=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),R=x=>Math.max(1,Math.round(x));
+  const au=!(G.S.gt>=0),ng=Math.min(g.length,au?rr(R(n*.1),R(n*.2)):Math.min(G.S.gt,n)),nd=Math.min(d.length,rr(R(n*.2),R(n*.3)),n-ng);
+  const out=[...g.slice(0,ng),...d.slice(0,nd)];
+  out.push(...f.slice(0,n-out.length));
+  if(out.length<n)out.push(...d.slice(nd,nd+n-out.length));
+  if(au&&out.length<n)out.push(...g.slice(ng,ng+n-out.length));
+  return sh(out).slice(0,n)}
+// وضع اللعب ضد الذكاء الاصطناعي (خصم محاكى داخل اللعبة)
+const AIN=['سهل','متوسط','صعب'],AIP=[[.85,.6,.35,.15],[.95,.8,.6,.35],[.99,.92,.8,.6]];
+function sAI(){show(`<div class="ttl">🤖 ضد الذكاء الاصطناعي</div><p class="sub">اختر مستوى الخصم</p>`+[['😊','سهل','يغلط كثير ويجاوب ببطء','#2fb344','#1b7f3b'],['😎','متوسط','تحدٍّ متوازن','#ff9e00','#f77f00'],['🔥','صعب','سريع ودقيق','#ff4d6d','#b5179e']].map((r,i)=>`<button class="row" style="--g1:${r[3]};--g2:${r[4]};animation-delay:${i*.08}s" onclick="aiGame(${i})"><i>${r[0]}</i><span><b>${r[1]}</b><small>${r[2]}</small></span></button>`).join('')+`<button class="g" onclick="sMode()">رجوع</button>`)}
+function aiGame(D){mkHost();G.D=D;G.p.bot={n:'🤖 AI · '+AIN[D],s:0,a:null};begin()}
+const botDelay=()=>Math.max(1500,Math.min(.85,[.55,.4,.25][G.D]*(.5+Math.random()))*G.S.t*1000);
+function botMove(){
+  const b=G.p.bot,q=G.qs[G.i];if(!b||!q||b.a!==null||G.res)return;
+  const D=G.D;let lv;
+  if(q.open)lv=1+Math.floor(Math.pow(Math.random(),[2.2,1.4,.9][D])*4);
+  else lv=Math.random()<AIP[D][q.l-1]?q.l:0;
+  b.a=1;b.ok=lv>0;b.g=lv?L[lv-1][0]:0;b.s+=b.g;b.miss=0;if(lv)fastBonus('bot',b);
+  if(allDone())res()}
+// ===== مجالا النحو والإملاء (عربي فقط، مخفيان بالإنجليزي) =====
+Q.nahw=[["ما نوع الكلمة «كتاب»؟",1,"اسم","فعل","حرف"],["ما نوع الكلمة «يلعب»؟",1,"فعل مضارع","فعل ماضٍ","اسم"],["الجملة التي تبدأ باسم تسمى؟",1,"جملة اسمية","جملة فعلية","جملة شرطية"],["الجملة التي تبدأ بفعل تسمى؟",1,"جملة فعلية","جملة اسمية","جملة شرطية"],["ما علامة رفع الفاعل الأصلية؟",1,"الضمة","الفتحة","الكسرة"],["ما علامة نصب المفعول به الأصلية؟",1,"الفتحة","الضمة","الكسرة"],["ما علامة جر الاسم الأصلية؟",1,"الكسرة","الفتحة","السكون"],["في جملة «ذهب محمد إلى المدرسة» ما الحرف؟",1,"إلى","ذهب","محمد"],
+["ما إعراب «محمد» في جملة «جاء محمدٌ»؟",2,"فاعل مرفوع","مفعول به منصوب","مبتدأ مرفوع"],["أي مما يلي من الأفعال الخمسة؟",2,"يكتبون","كتب","يكتبُ"],["ما جمع التكسير لكلمة «كتاب»؟",2,"كُتُب","كاتبون","كتابات"],["ما مثنى «معلم» في حالة الرفع؟",2,"معلمان","معلمين","معلمون"],["ما جمع المذكر السالم لـ«مهندس» في حالة الرفع؟",2,"مهندسون","مهندسين","مهندسات"],["ما نوع «هذا» في اللغة؟",2,"اسم إشارة","ضمير","اسم موصول"],["ما نوع الفعل «اكتبْ»؟",2,"فعل أمر","فعل ماضٍ","فعل مضارع"],["أي مما يلي من أخوات «كان»؟",2,"أصبح","إنّ","لعلّ"],
+["ما علامة نصب «المعلمين» في «رأيتُ المعلمين»؟",3,"الياء لأنه جمع مذكر سالم","الفتحة","الكسرة","الألف"],["ما إعراب «مجتهدٌ» في «إنّ الطالبَ مجتهدٌ»؟",3,"خبر إنّ مرفوع","اسم إنّ منصوب","نعت مرفوع","حال منصوب"],["ما علامة جزم الفعل في «لم يكتبْ»؟",3,"السكون","حذف النون","حذف حرف العلة","الفتحة"],["ما نوع الجملة «الطالبُ يكتب الدرس»؟",3,"جملة اسمية","جملة فعلية","جملة شرطية"],["ما المبتدأ في جملة «العلمُ نورٌ»؟",3,"العلم","نور","لا يوجد"],["ما نوع «الذي» في اللغة؟",3,"اسم موصول","اسم إشارة","ضمير منفصل"],["ما إعراب «مسرعًا» في «جاء الطالبُ مسرعًا»؟",3,"حال منصوب","مفعول به","خبر"],["أي كلمة مما يلي من الأسماء الخمسة؟",3,"ذو","ابن","أمّ","بنت"],["أي مما يلي اسم منقوص؟",3,"القاضي","الفتى","المصطفى","الدنيا"],["كم عدد إنّ وأخواتها (مع إنّ)؟",3,"6","5","7","4"],["من صاحب كتاب «الكتاب» في النحو؟",3,"سيبويه","الخليل بن أحمد","الكسائي","ابن مالك"],["من صاحب «الألفية» في النحو؟",3,"ابن مالك","سيبويه","ابن هشام","الزمخشري"],["من يُنسب إليه وضع علم النحو؟",3,"أبو الأسود الدؤلي","سيبويه","الخليل بن أحمد"],
+["ما سبب منع «أحمد» من الصرف؟",4,"العلمية ووزن الفعل","العلمية والتأنيث","العجمة","صيغة منتهى الجموع"],["ما علامة جر «مساجد» في «صليتُ في مساجدَ كثيرةٍ»؟",4,"الفتحة نيابة عن الكسرة","الكسرة","الياء","الضمة"],["ما إعراب «إياك» في «إياكَ نعبدُ»؟",4,"ضمير منفصل في محل نصب مفعول به مقدم","ضمير متصل في محل نصب","فاعل مرفوع","مبتدأ مرفوع"],["ما إعراب «أيها» في «يا أيها الناسُ»؟",4,"منادى مبني على الضم في محل نصب","مفعول به منصوب","مبتدأ مرفوع","فاعل مرفوع"],["ما نوع «ما» في «ما أجملَ السماءَ!»؟",4,"ما التعجبية","ما النافية","ما الاستفهامية","ما الموصولة"],["ما نوع الفعل «ليس» من حيث التصرف؟",4,"فعل جامد","فعل متصرف","فعل مضارع"],["كم عدد كان وأخواتها (مع كان)؟",4,"13","10","12","15"]];
+Q.imla=[["أي كتابة صحيحة؟",1,"مدرسة","مدرسه","مدرصة"],["أي كتابة صحيحة؟",1,"هذا","هاذا","هزا"],["أي كتابة صحيحة؟",1,"لكن","لاكن","لاكنْ"],["أي كتابة صحيحة؟",1,"إن شاء الله","إنشاء الله","إنشالله"],["أي كتابة صحيحة؟",1,"الذي","الذى","اللذي"],["أي كتابة صحيحة؟",1,"ذلك","ذالك","زلك"],["أي كتابة صحيحة؟",1,"أنا","انا","آنا"],["أي كلمة تنتهي بتاء مربوطة؟",1,"شجرة","بيت","وقت"],
+["كيف تُكتب أداة الجر التي تفيد الانتهاء؟",2,"إلى","إلا","الى"],["أي كتابة صحيحة لاسم الفاعل من «آمن»؟",2,"مؤمن","مومن","مأمن"],["أي كتابة صحيحة؟",2,"جزء","جزؤ","جزئ"],["أي كتابة صحيحة؟",2,"شيء","شئ","شيئ"],["أي كتابة صحيحة؟",2,"قرأ","قرا","قرءا"],["أي كلمة تُكتب بألف مقصورة (ى) في آخرها؟",2,"مستشفى","دعا","سما"],["أين تُكتب الهمزة في «مسؤول»؟",2,"على الواو","على الألف","على الياء","على السطر"],["أي كتابة صحيحة؟",2,"موسى","موسا","موسي"],
+["أين تُكتب الهمزة في «رئيس»؟",3,"على الياء","على الألف","على الواو","على السطر"],["أين تُكتب الهمزة في «مبدأ»؟",3,"على الألف","على الواو","على الياء","على السطر"],["أين تُكتب الهمزة في «سُئل»؟",3,"على الياء","على الواو","على الألف","على السطر"],["أي كتابة صحيحة؟",3,"اجتماع","إجتماع","أجتماع"],["أين تُكتب الهمزة في «قرّاء»؟",3,"على السطر","على الألف","على الياء","على الواو"],["أي الكلمات التالية تُكتب بتاء مفتوحة (ت) في آخرها؟",3,"بيت","شجرة","مدرسة","مكتبة"],["أي كتابة صحيحة؟",3,"رؤوس","روؤس","رؤس"],["أين تُكتب الهمزة في «فئة»؟",3,"على الياء","على السطر","على الألف","على الواو"],
+["أين تُكتب الهمزة في «بَطُؤَ»؟",4,"على الواو","على الألف","على الياء","على السطر"],["كيف تُكتب (أن + لا) في: أرجو ___ تتأخر؟",4,"ألّا","إلّا","ألا"],["أي كتابة صحيحة؟",4,"الكبرياء","الكبرياؤ","الكبريائ"],["أين تُكتب الهمزة في «تفاؤل»؟",4,"على الواو","على الألف","على السطر","على الياء"],["أين تُكتب الهمزة في «مَرْئِيّ»؟",4,"على الياء","على السطر","على الألف","على الواو"],["أين تُكتب الهمزة في «يَؤُمُّ»؟",4,"على الواو","على الألف","على الياء","على السطر"],["كيف تُكتب (على + ما الاستفهامية)؟",4,"علامَ","علما","علاما"]];
+Q.nahw.forEach(q=>q.st=2);Q.imla.forEach(q=>q.st=1);
+const hid=k=>lang=='en'&&(k=='islam'||k=='nahw'||k=='imla'||k=='uq');
+const stT=(k,c,m)=>{const f=x=>String(x).replace(/[\u064B-\u0652\u0640\s]/g,'');return m==1?f(k)==f(c):nz(k)==nz(c)};
+// ===== ما الجديد (زر ؟ بجانب رقم النسخة): أضف سطرًا جديدًا في أول القائمة مع كل تعديل، والرقم تحت الحقوق يتحدث تلقائيًا =====
+const CHG=[
+{v:'1.33',ar:['مجال «أسئلة اللاعبين»: اكتب سؤالك (5 يوميًا) وتنحفظ الأسئلة ويلعبها كل اللاعبين'],en:['New "Player Questions" category: write your own question (5 per day) and it is saved for every player']},
+{v:'1.32',ar:['زر ؟ بجانب رقم النسخة يعرض ما الجديد'],en:["A ? button next to the version number shows what's new"]},
+{v:'1.31',ar:['مجال «اسأل أنت وهم يجاوبون» للغرفة: المضيف يكتب السؤال ويحكم على الإجابات','مجالا النحو والإملاء (عربي فقط)','رقم النسخة يزيد مع كل تعديل'],en:['New "You Ask, They Answer" room mode: the host writes the question and judges the answers','Arabic grammar and spelling categories (Arabic only)','The version number now increases with every update']},
+{v:'1.30',ar:['اللغة الإنجليزية: كل القوائم والأسئلة مع زرّي AR/EN','إخفاء مجال الدين الإسلامي بالإنجليزي','إضافة رقم النسخة تحت الحقوق'],en:['English language: all menus and questions, with AR/EN buttons','Islamic category hidden in English','Version number added under the credits']},
+{v:'≤1.29',ar:['TOP 10 اليوم للّعب الفردي','بونص السرعة ⚡','اللعب ضد الذكاء الاصطناعي','غير متصل، والطرد، وزر الخروج في الغرفة','مجالا القيمينق والرياضيات'],en:["Today's TOP 10 for solo play",'Speed bonus ⚡','Play against the AI','Offline status, kicking players, and an exit button in rooms','Gaming and Math categories']}];
+{const v=$('#vn');if(v)v.textContent='V:'+CHG[0].v}
+function showChg(){
+  const en=lang=='en',o=document.createElement('div');o.id='chgm';
+  o.onclick=e=>{if(e.target==o)o.remove()};
+  o.innerHTML=`<div class="chgb"><div class="lbh">🆕 ${en?"What's new":'ما الجديد'}</div>`+CHG.map(c=>`<p class="chgv">V:${c.v}</p>`+(en?c.en:c.ar).map(x=>`<p class="chgi">• ${esc(x)}</p>`).join('')).join('')+`<button class="btn" onclick="this.closest('#chgm').remove()">${en?'Close':'إغلاق'}</button></div>`;
+  document.body.appendChild(o)}
+// ===== مجال «أسئلة اللاعبين»: كل لاعب يكتب حتى 5 أسئلة يوميًا (يتجدد 12 منتصف الليل بتوقيت السعودية) وتنحفظ في Firebase دائمًا =====
+let UQ=[];
+async function uqLoad(){
+  let raw=[];
+  try{
+    if(LB_URL){const r=await fetch(`${LB_URL}/uq.json?orderBy=%22$key%22&limitToLast=500`);const j=await r.json();raw=Object.values(j||{})}
+    else raw=JSON.parse(localStorage.msq_uq||'[]');
+  }catch(e){}
+  UQ=raw.filter(x=>x&&x.q&&x.c&&Array.isArray(x.w)&&x.w.length>=2&&new Set([x.c,...x.w]).size==x.w.length+1).map(x=>{const a=[String(x.q).slice(0,200),Math.min(4,Math.max(1,+x.l||1)),String(x.c).slice(0,60),...x.w.slice(0,4).map(w=>String(w).slice(0,60))];a.uq=1;a.by=String(x.by||'').slice(0,14);return a})}
+function sUQ(done){
+  const d=sday(),used=+(localStorage['msq_uq_'+d]||0);
+  show(`<div class="ttl">✍️ اكتب سؤالك</div><p class="sub">متبقي لك اليوم: <b id="uqr">${Math.max(0,5-used)}</b> من 5 <span class="lbcd">${cdTxt()}</span></p>${done?'<p class="sub">✅ انحفظ سؤالك وبيظهر لكل اللاعبين!</p>':''}<textarea id="uqq" rows="2" maxlength="200" placeholder="اكتب سؤالك هنا"></textarea><input id="uqc" maxlength="60" placeholder="✅ الإجابة الصحيحة"><input id="uqw1" maxlength="60" placeholder="❌ إجابة خاطئة 1"><input id="uqw2" maxlength="60" placeholder="❌ إجابة خاطئة 2"><input id="uqw3" maxlength="60" placeholder="❌ إجابة خاطئة 3 (اختياري)"><select id="uql">${L.map((x,i)=>`<option value="${i+1}">${x[1]} · ${x[0]}</option>`).join('')}</select><p id="uqf" class="sub"></p><button class="btn" onclick="uqSubmit()">📤 احفظ السؤال</button><button class="g" onclick="sMode()">رجوع</button>`);
+  if(LB_URL)fetch(`${LB_URL}/uqc/${d}/${lkey(me)}.json`).then(r=>r.json()).then(n=>{const e=$('#uqr');if(e)e.textContent=Math.max(0,5-Math.max(used,+n||0))}).catch(()=>{})}
+async function uqSubmit(){
+  const g=id=>($('#'+id).value||'').trim(),f=$('#uqf'),q=g('uqq').slice(0,200),c=g('uqc').slice(0,60),w=['uqw1','uqw2','uqw3'].map(g).filter(Boolean).map(x=>x.slice(0,60)),l=Math.min(4,Math.max(1,+$('#uql').value||1));
+  if(!q||!c||w.length<2){f.textContent='اكتب السؤال والإجابة الصحيحة وإجابتين خاطئتين على الأقل';return}
+  if(new Set([c,...w]).size<w.length+1){f.textContent='الإجابات لازم تكون مختلفة';return}
+  const d=sday(),lk='msq_uq_'+d;let used=+(localStorage[lk]||0);
+  try{if(LB_URL){const n=await(await fetch(`${LB_URL}/uqc/${d}/${lkey(me)}.json`)).json();used=Math.max(used,+n||0)}}catch(e){}
+  if(used>=5){f.textContent='وصلت الحد اليومي (5 أسئلة). يتجدد 12 منتصف الليل بتوقيت السعودية';return}
+  f.textContent='...';
+  const rec={q,c,w,l,by:me,t:Date.now()};
+  try{
+    if(LB_URL){
+      let r=await fetch(`${LB_URL}/uq.json`,{method:'POST',body:JSON.stringify(rec)});if(!r.ok)throw 0;
+      r=await fetch(`${LB_URL}/uqc/${d}/${lkey(me)}.json`,{method:'PUT',body:JSON.stringify(used+1)});if(!r.ok)throw 0
+    }else{const a=JSON.parse(localStorage.msq_uq||'[]');a.push(rec);localStorage.msq_uq=JSON.stringify(a)}
+    localStorage[lk]=used+1
+  }catch(e){f.textContent='تعذّر الحفظ، جرّب مرة ثانية';return}
+  sUQ(1)}
+// ===== طور «اسأل أنت وهم يجاوبون» (الغرفة فقط: المضيف يكتب السؤال والكل يجاوب كتابة والمضيف يحكم) =====
+const askBoard=()=>Object.entries(G.p).filter(([k])=>k!='host').map(([k,p])=>({n:p.n,s:p.s,o:!!p.off})).sort((a,b)=>b.s-a.s);
+const setUI=()=>cat=='ask'?'<p>المجال '+ss('c',Object.entries(C).filter(([k])=>!hid(k)))+'</p><p class="sub">🎤 أنت تكتب الأسئلة والكل يجاوب كتابة، وأنت تحكم على الإجابات</p>':setUI0();
+function askStart(){
+  if(Object.keys(G.p).length<2){alert(tt('لازم يدخل لاعب واحد على الأقل'));return}
+  over=0;clearTimeout(G.tm);clearTimeout(G.bt);G.qs=[];G.res=0;Object.values(G.p).forEach(p=>{p.s=0;p.miss=0});
+  G.i=0;G.ask={n:0,q:'',l:1,ans:{},j:{},open:0};askNext()}
+function askNext(){const a=G.ask;a.n++;a.ans={};a.j={};a.open=0;send({t:'AW',n:a.n,sc:askBoard()})}
+function askLv(l){G.ask.l=l;for(let i=1;i<=4;i++){const b=$('#lv'+i);if(b)b.classList.toggle('on',i==l)}}
+function askCompose(m){show(`<div class="ttl">🎤 سؤالك رقم ${m.n}</div><textarea id="aq" rows="3" placeholder="اكتب سؤالك هنا"></textarea><p class="sub">مستوى السؤال</p><div class="grid">${L.map((x,i)=>`<button class="card" id="lv${i+1}" style="--g1:#222;--g2:#000;padding:10px" onclick="askLv(${i+1})">${x[1]}<br>${x[0]}</button>`).join('')}</div><button class="btn" onclick="askSend()">📤 إرسال السؤال</button>`+tbl(m.sc)+`<button class="g" onclick="askEnd()">🏁 إنهاء اللعبة</button>`);askLv(G.ask.l||1)}
+function askSend(){const q=($('#aq').value||'').trim();if(!q)return;const a=G.ask;a.q=q.slice(0,300);a.open=1;send({t:'AQ',n:a.n,q:a.q,l:a.l})}
+function askPanel(){const a=G.ask,ks=Object.keys(G.p).filter(k=>k!='host');
+  show(`<div class="top"><span>#${a.n}</span><span class="lv l${a.l}">${L[a.l-1][1]} · ${L[a.l-1][0]}</span></div><h3>${esc(a.q)}</h3><p class="sub">الإجابات (${ks.filter(k=>a.ans[k]).length}/${ks.length})</p><ul class="lb">${ks.map((k,i)=>{const p=G.p[k],r=a.ans[k],j=a.j[k];return `<li class="${p.off?'off':''}" style="--c:hsl(${(i*67+200)%360},85%,62%);--w:0%"><span class="nm">${esc(p.n)}<br><small class="gy">${r?esc(r.a):'— لم يجب —'}</small></span>${r?`<button class="kick" style="background:${j===true?'#1faa59':'#444'}" onclick="askJ(${i},true)">✅</button><button class="kick" style="background:${j===false?'#d63a4f':'#444'}" onclick="askJ(${i},false)">❌</button>`:''}</li>`}).join('')}</ul><button class="btn" onclick="askFinal()">👁 كشف النتيجة</button>`)}
+function askJ(i,v){const k=Object.keys(G.p).filter(k=>k!='host')[i];if(k&&G.ask&&G.ask.open&&G.ask.ans[k]){G.ask.j[k]=v;askPanel()}}
+function askAns(id,a){const g=G.ask;if(!g||!g.open||!G.p[id]||!a)return;g.ans[id]={a,at:Date.now()};delete g.j[id];
+  const c=conns.find(c=>c.peer==id);try{c&&c.send({t:'AK'})}catch(e){}askPanel()}
+function askFinal(){const a=G.ask;if(!a||!a.open)return;a.open=0;
+  const ks=Object.keys(G.p).filter(k=>k!='host'),pts=L[a.l-1][0];let first=null;
+  ks.forEach(k=>{if(a.j[k]===true&&a.ans[k]&&(first==null||a.ans[k].at<a.ans[first].at))first=k});
+  const rows=ks.map(k=>{const p=G.p[k],r=a.ans[k],ok=a.j[k]===true&&!!r;let g=0,bn=0;if(ok){g=pts;p.s+=g;if(k==first&&ks.length>=2){bn=10;p.s+=10}}return{n:p.n,a:r?r.a:'',ok,g,bn,d:!!r}});
+  send({t:'AR',n:a.n,q:a.q,l:a.l,rows,sc:askBoard()})}
+function askEnd(){over=1;send({t:'E',sc:askBoard()})}
+function askSubmit(){const v=($('#aa').value||'').trim();if(!v)return;try{host.send({t:'aa',a:v.slice(0,200)})}catch(e){}}
+// ===== English / اللغة =====
+const MAP=`أسئلة معلومات عامة=General Knowledge
+أسئلة جغرافيا=Geography
+أسئلة في الدين الإسلامي=Islamic Knowledge
+جميع المجالات (ميكس)=All Topics (Mix)
+كرة القدم=Football
+القيمينق=Gaming
+الرياضيات=Math
+مكرر=Common
+مُش بطال!=Not Bad!
+دافور!=Pro!
+عامة=General
+جغرافيا=Geography
+إسلامي=Islamic
+كرة قدم=Football
+قيمينق=Gaming
+رياضيات=Math
+ميكس=Mix
+تحدّى أصحابك وأثبت مين الأقوى!=Challenge your friends and prove who's the best!
+يلا نبدأ=Let's go
+اكتب اسمك هنا=Type your name here
+أهلاً=Hello
+اختر المجال=Choose a category
+اختر وضع اللعب=Choose a game mode
+وحدك=Solo
+أونلاين=Online
+ضد شخص عشوائي=vs a random player
+غرفة أصدقاء=Friends Room
+حتى 8 لاعبين عبر كود=Up to 8 players via a code
+انضم لغرفة=Join a Room
+ادخل كود الغرفة=Enter the room code
+ضد الذكاء الاصطناعي=vs Artificial Intelligence
+خصم كمبيوتر بثلاث مستويات=Computer opponent in three levels
+اختر مستوى الخصم=Choose the opponent's level
+يغلط كثير ويجاوب ببطء=Makes many mistakes and answers slowly
+تحدٍّ متوازن=A balanced challenge
+سريع ودقيق=Fast and accurate
+سهل=Easy
+متوسط=Medium
+صعب=Hard
+وضع=Mode
+ابدأ اللعب=Start playing
+رجوع=Back
+خروج=Exit
+اعطه أصحابك (حد أقصى 8 لاعبين)=Give it to your friends (max 8 players)
+مشاركة رابط الغرفة=Share room link
+ابدأ اللعبة=Start game
+بانتظار الخصم=Waiting for an opponent
+بانتظار المضيف لإعادة اللعبة=Waiting for the host to restart
+الكود:=Code:
+الغرفة=Room
+أسئلة G.O.A.T في الجولة=G.O.A.T questions per round
+تلقائي (1-2)=Auto (1-2)
+تلقائي=Auto
+بدون=None
+عدد الأسئلة=Number of questions
+مدة السؤال (ثانية)=Question time (seconds)
+نوع الإجابة=Answer type
+عدد المحاولات=Attempts
+المجال=Category
+اختيارات=Choices
+كتابة=Typing
+محاولات=attempts
+أسئلة=questions
+طرد=Kick
+إرسال=Submit
+اكتب إجابتك=Type your answer
+صح!=Correct!
+إجابة غلط=Wrong answer
+غلط! باقي=Wrong! Tries left:
+محاولة=
+غلط=Wrong
+ما جاوب=No answer
+غير متصل=Offline
+طُرد (3 أسئلة بدون إجابة)=Kicked (3 unanswered questions)
+بونص السرعة=Speed bonus
+الإجابة الصحيحة:=Correct answer:
+أمثلة على إجابات صحيحة:=Examples of correct answers:
+سؤال مفتوح:=Open question:
+النتيجة النهائية=Final results
+إعادة اللعبة بنفس الإعدادات=Replay with the same settings
+الرجوع للوبي (تغيير الإعدادات)=Back to lobby (change settings)
+دعوة للغرفة=Room invitation
+ادخل اسمك للانضمام=Enter your name to join
+انضم الآن=Join now
+انضم=Join
+كود الغرفة=Room code
+اسمك=Your name
+صار خطأ بالاتصال=Connection error
+ما لقينا الغرفة، تأكد من الكود أو إن المضيف فاتح الصفحة=Room not found. Check the code and make sure the host has the page open
+تعذّر الاتصال بالسيرفر=Could not reach the server
+انقطع الاتصال=Connection lost
+اللعبة بدأت بالفعل=The game has already started
+الغرفة ممتلئة=The room is full
+تم طردك من الغرفة لأنك ما جاوبت 3 أسئلة متتالية=You were removed from the room for not answering 3 questions in a row
+المضيف غير متصل منذ دقيقة وتم إخراجك من الغرفة=The host has been offline for a minute and you were removed from the room
+طردك المضيف من الغرفة=The host removed you from the room
+المضيف أغلق الغرفة=The host closed the room
+المضيف غير متصل=Host is offline
+جاري إعادة الاتصال... سيتم إخراجك بعد=Reconnecting... You will be removed in
+جاري التجهيز...=Setting up...
+جاري الاتصال...=Connecting...
+اليوم=Today
+يتجدد بعد=Resets in
+(12 منتصف الليل بتوقيت السعودية)=(midnight, Saudi time)
+ما فيه أحد لسا — كن الأول!=Nobody yet — be the first!
+تعذّر تحميل الترتيب=Couldn't load the leaderboard
+الترتيب على جهازك فقط=Leaderboard on your device only
+تعال العب معي M&S Quiz! ادخل الغرفة: =Come play M&S Quiz with me! Join the room: 
+تم نسخ رابط الغرفة ✅=Room link copied ✅
+انسخ الرابط=Copy the link
+تبي تغلق الغرفة؟ بيطلع كل اللاعبين=Close the room? All players will be removed
+صنع بواسطة مؤيد القرني=Made by Moayad Al-Qarni
+اسأل أنت وهم يجاوبون=You Ask, They Answer
+سؤالك رقم=Your question #
+اكتب سؤالك هنا=Write your question here
+مستوى السؤال=Question level
+إرسال السؤال=Send question
+إنهاء اللعبة=End game
+المضيف يكتب السؤال التالي...=The host is writing the next question...
+الإجابات=Answers
+لم يجب=Not answered
+كشف النتيجة=Reveal results
+السؤال التالي=Next question
+بانتظار المضيف...=Waiting for the host...
+تم إرسال إجابتك (تقدر تعدلها قبل ما المضيف يكشف)=Your answer was sent (you can edit it until the host reveals)
+لازم يدخل لاعب واحد على الأقل=At least one player must join
+أنت تكتب الأسئلة والكل يجاوب كتابة، وأنت تحكم على الإجابات=You write the questions, everyone answers by typing, and you judge the answers
+أسئلة اللاعبين=Player Questions
+اللاعبين=Players
+اكتب سؤالك=Write your question
+حد أقصى 5 أسئلة يوميًا=Max 5 questions per day
+متبقي لك اليوم:=Left for you today:
+من 5=of 5
+انحفظ سؤالك وبيظهر لكل اللاعبين!=Your question was saved and will appear for all players!
+الإجابة الصحيحة=Correct answer
+إجابة خاطئة=Wrong answer
+(اختياري)=(optional)
+احفظ السؤال=Save question
+اكتب السؤال والإجابة الصحيحة وإجابتين خاطئتين على الأقل=Write the question, the correct answer, and at least two wrong answers
+الإجابات لازم تكون مختلفة=The answers must be different
+وصلت الحد اليومي (5 أسئلة). يتجدد 12 منتصف الليل بتوقيت السعودية=You reached the daily limit (5 questions). Resets at midnight, Saudi time
+تعذّر الحفظ، جرّب مرة ثانية=Couldn't save, try again
+ما فيه أسئلة كافية لسا في مجال أسئلة اللاعبين — اكتب أسئلتك!=Not enough player questions yet — write some!`.split('\n').filter(Boolean).map(l=>{const i=l.indexOf('=');return[l.slice(0,i),l.slice(i+1)]}).sort((a,b)=>b[0].length-a[0].length);
+const AR=/[\u0600-\u06FF]/;
+function tt(s){if(lang!='en'||!AR.test(s))return s;MAP.forEach(([a,b])=>{s=s.split(a).join(b)});return s.replace(/(\d+) ث/g,'$1s')}
+function trNode(n){if(n.nodeType==3){const v=n.nodeValue;if(AR.test(v)){const w=tt(v);if(w!=v)n.nodeValue=w}}else if(n.nodeType==1){const v=n.getAttribute('placeholder');if(v&&AR.test(v))n.setAttribute('placeholder',tt(v));n.childNodes.forEach(trNode)}}
+// ترجمة الأسئلة (بنفس ترتيب الأسئلة العربية؛ مجال الدين الإسلامي غير مترجم لأنه مخفي بالإنجليزي)
+const TR={gen:`How many days are in a week?|7|5|6
+What is the largest planet in the solar system?|Jupiter|Saturn|Earth
+Which gas do we breathe to stay alive?|Oxygen|Nitrogen|Helium
+Who invented the light bulb?|Thomas Edison|Nikola Tesla|Graham Bell
+In which year did World War II begin?|1939|1914|1945
+What is the fastest land animal?|Cheetah|Lion|Horse
+Which chemical element has the symbol Au?|Gold|Silver|Aluminum|Copper
+How many bones are in the adult human body?|206|180|250|300
+What is the smallest bone in the human body?|Stapes|Incus|Malleus
+How many main colors are in a rainbow?|7|6|8
+Which planet is called the Red Planet?|Mars|Venus|Mercury
+Which programming language was created by Guido van Rossum?|Python|Java|Ruby
+How many hearts does an octopus have?|3|1|2
+What is the largest organ in the human body?|Skin|Liver|Lung
+Who painted The Last Supper?|Leonardo da Vinci|Michelangelo|Raphael
+Who was the first human in space?|Yuri Gagarin|Neil Armstrong|Alan Shepard
+What is the atomic number of tungsten?|74|72|76|78
+Which scientist formulated the incompleteness theorems?|Kurt Gödel|Alan Turing|David Hilbert|Bertrand Russell
+Which is the smaller of Mars's two moons?|Deimos|Phobos|Io
+In which year was 'On the Origin of Species' published?|1859|1871|1844|1865
+What was the capital of the Aztec Empire?|Tenochtitlan|Cusco|Teotihuacan
+Who was the first person to win Nobel Prizes in two different sciences?|Marie Curie|Linus Pauling|Albert Einstein
+Name a famous scientist|Einstein,Newton,Darwin,Tesla,Edison|Galileo,Pasteur,Curie,Hawking,Bohr,Faraday,Mendel|Planck,Schrodinger,Heisenberg,Kepler,Mendeleev,Feynman,Rutherford,Fermi|Cavendish,Noether,Ramanujan,Godel
+Which dwarf planet did the Dawn spacecraft visit in 2015?|Ceres|Vesta|Pluto|Eris
+Who was the first woman to win the Turing Award?|Frances Allen|Grace Hopper|Barbara Liskov|Ada Lovelace
+In which year did J.J. Thomson discover the electron?|1897|1905|1911|1887
+Who declined the Fields Medal in 2006?|Grigori Perelman|Terence Tao|Andrew Wiles|Grigory Margulis
+Who was the architect of the Step Pyramid at Saqqara?|Imhotep|Hemiunu|Senenmut
+What is Earth's equatorial diameter in kilometers?|12756|12742|12650|12870
+Who first described the pulmonary circulation?|Ibn al-Nafis|Avicenna|Al-Razi|William Harvey`,geo:`What is the capital of Saudi Arabia?|Riyadh|Jeddah|Mecca
+What is the capital of the UAE?|Abu Dhabi|Dubai|Sharjah
+Which is the largest continent by area?|Asia|Africa|Europe
+Which is the largest country by area?|Russia|Canada|China
+What is the capital of Australia?|Canberra|Sydney|Melbourne
+What is the capital of Kazakhstan?|Astana|Almaty|Bishkek|Tashkent
+Which country has the most islands?|Sweden|Indonesia|Japan|Philippines
+What is the deepest lake in the world?|Baikal|Victoria|Tanganyika
+What is the capital of Bhutan?|Thimphu|Kathmandu|Dhaka|Colombo
+What is the largest ocean?|Pacific|Atlantic|Indian
+On which continent is Egypt?|Africa|Asia|Europe
+What is the capital of Japan?|Tokyo|Kyoto|Osaka
+What is the longest mountain range in the world?|The Andes|The Himalayas|The Rockies
+What is the capital of Turkey?|Ankara|Istanbul|Izmir
+What is the smallest country in the world by area?|Vatican City|Monaco|San Marino
+What is the tallest waterfall in the world?|Angel Falls|Niagara Falls|Victoria Falls
+What is the capital of Malawi?|Lilongwe|Blantyre|Lusaka|Harare
+What is the capital of Kiribati?|South Tarawa|Majuro|Funafuti|Vaitupu
+Which country has the most time zones, including its territories?|France|Russia|United States
+Which sea has no land boundaries?|Sargasso Sea|South China Sea|Arabian Sea
+Name an Arab country|Saudi Arabia,Egypt,UAE,United Arab Emirates,Qatar,Kuwait|Jordan,Iraq,Syria,Lebanon,Morocco,Tunisia,Oman,Bahrain|Algeria,Libya,Yemen,Sudan,Palestine|Mauritania,Somalia,Djibouti,Comoros
+What is the political capital of Burundi?|Gitega|Bujumbura|Kigali|Kampala
+What is the highest peak in Oceania?|Puncak Jaya|Kosciuszko|Mount Cook|Wilhelm
+What is the legislative capital of Sri Lanka?|Sri Jayawardenepura Kotte|Colombo|Kandy|Galle
+Which country has no official capital?|Nauru|Palau|Tuvalu|Liechtenstein
+What is the deepest point in the Atlantic Ocean?|Puerto Rico Trench|Romanche Trench|Tonga Trench|South Sandwich Trench
+Which is the only country located in all four hemispheres?|Kiribati|Indonesia|Ecuador|Kenya
+What is the constitutional capital of Bolivia?|Sucre|La Paz|Cochabamba|Santa Cruz`,game:`What is the famous block-building game called?|Minecraft|Roblox|Fortnite
+What is Mario's brother's name?|Luigi|Bowser|Wario
+Which company made the PlayStation?|Sony|Microsoft|Nintendo
+Which company made the Xbox?|Microsoft|Sony|Sega
+What is the fast blue hedgehog called?|Sonic|Shadow|Knuckles
+Which game has the Creeper?|Minecraft|Fortnite|Terraria
+Who is the hero of The Legend of Zelda series?|Link|Zelda|Ganon
+What is the famous yellow Pokémon called?|Pikachu|Charmander|Squirtle
+Which company developed The Legend of Zelda?|Nintendo|Sega|Capcom
+Who is the main character of the Halo series?|Master Chief|Marcus Fenix|Doom Guy
+Which game features Liberty City and San Andreas?|GTA|Watch Dogs|Saints Row
+How many players are on one team in Valorant?|5|4|6
+What is the city in Cyberpunk 2077 called?|Night City|Los Santos|New York
+Which game stars Kratos?|God of War|Diablo|Doom
+Who developed The Last of Us?|Naughty Dog|Rockstar|Valve
+In which year was the full version of Minecraft released?|2011|2009|2013
+What is the sunken city in BioShock?|Rapture|Columbia|City 17
+Who is the protagonist of Half-Life?|Gordon Freeman|Isaac Clarke|John Marston
+Who developed The Witcher 3?|CD Projekt Red|Bethesda|BioWare
+How many players are in a match of the original PUBG?|100|50|150
+Which engine does Fortnite run on?|Unreal Engine|Unity|CryEngine
+Which game won Game of the Year 2023 at The Game Awards?|Baldur's Gate 3|Zelda: Tears of the Kingdom|Alan Wake 2
+Who is the protagonist of The Witcher?|Geralt|Ciri|Vesemir
+In which year was Atari's Pong released?|1972|1975|1968|1980
+Who programmed the original Tetris?|Alexey Pajitnov|Hideo Kojima|Satoru Iwata
+In which game do the First Flame and Lothric appear?|Dark Souls|Elden Ring|Bloodborne|Sekiro
+In which year did the first PlayStation launch in Japan?|1994|1995|1993|1996
+Who was the lead programmer of the original Doom?|John Carmack|John Romero|Sid Meier
+Who developed Sekiro?|FromSoftware|Capcom|Remedy
+How many Pokémon are in Generation 1?|151|150|149|152
+Name a popular video game|Minecraft,Fortnite,PUBG,FIFA,GTA,Call of Duty,Roblox,Mario|The Witcher,Zelda,Valorant,Overwatch,Rocket League,Apex Legends,League of Legends,Super Smash Bros|Dark Souls,Elden Ring,Sekiro,Hollow Knight,Celeste,Stardew Valley,Diablo,Hades|Disco Elysium,NieR Automata,Okami,Control,Outer Wilds
+In which year was Space Invaders released?|1978|1972|1980|1982
+Who designed Pac-Man?|Toru Iwatani|Shigeru Miyamoto|Nolan Bushnell
+Who developed S.T.A.L.K.E.R.: Shadow of Chernobyl?|GSC Game World|4A Games|CD Projekt|Crytek
+In which year was Half-Life 2 released?|2004|2003|2005|2006
+Which engine was the original Doom built on?|id Tech 1|Unreal|Source|CryEngine
+In which year was Valve founded?|1996|1998|1994|2000
+Who is the protagonist of Disco Elysium?|Harry Du Bois|Kim Kitsuragi|Geralt
+In which year was the first Zelda game released?|1986|1985|1987|1984`,math:`How many faces does a cube have?|6|8|12
+How many sides does a hexagon have?|6|5|8
+What is the smallest prime number?|2|1|3
+What is the sum of a triangle's angles?|180|360|90
+What is the approximate value of π?|3.14|2.71|1.61
+What is 5! (5 factorial)?|120|60|24|720
+What is the approximate square root of 2?|1.414|1.732|1.618
+What is the approximate value of e?|2.718|3.141|1.618
+How many prime numbers are below 100?|25|20|26|30
+What is the sum of the numbers from 1 to 100?|5050|5000|5100|4950
+What is i², where i is the imaginary unit?|-1|1|i|0
+What is the derivative of sin(x)?|cos(x)|-sin(x)|tan(x)
+What is 0! (zero factorial)?|1|0|Undefined
+@113 What is ζ(2) (the Riemann zeta function at 2)?|π²/6|π/6|π²/3|π²/12
+What is the integral of e^(−x²) from −∞ to +∞?|√π|π|2π|√(2π)
+How many prime numbers are below 1000?|168|143|169|160
+What is the next perfect number after 28?|496|120|336|512
+What is the sum of the cubes of the numbers from 1 to 10?|3025|3000|3125|2025
+What is the smallest positive number divisible by every number from 1 to 10?|2520|1260|5040|3600
+How many diagonals does a regular 20-sided polygon have?|170|180|190|160
+What is 2^20?|1048576|1000000|1058576|1024000
+What is e^(iπ) + 1?|0|1|-1|i
+What is the first number of the form 2^p − 1 (p prime) that is not prime?|2047|127|8191|511`,foot:`How many players per team are on the pitch?|11|10|9
+Who won the 2022 World Cup?|Argentina|France|Brazil
+Which club is nicknamed 'Los Merengues'?|Real Madrid|Barcelona|Atletico Madrid
+Which country hosted the 2010 World Cup?|South Africa|Brazil|Germany
+Who has won the most Ballon d'Or awards?|Lionel Messi|Cristiano Ronaldo|Michel Platini
+How many times has Brazil won the World Cup?|5|4|6|3
+What is Liverpool's stadium called?|Anfield|Old Trafford|Etihad
+Who is the all-time top scorer in World Cup history?|Miroslav Klose|Ronaldo|Messi|Pelé
+Who won the first World Cup in 1930?|Uruguay|Argentina|Brazil|Italy
+What color is the card for a sending-off?|Red|Yellow|Blue
+How long is an official match, in minutes?|90|80|100
+Which country won the 2014 World Cup?|Germany|Argentina|Netherlands
+Who is the all-time top scorer in the Champions League?|Cristiano Ronaldo|Messi|Raúl
+Which club is nicknamed 'The Old Lady'?|Juventus|AC Milan|Roma
+Who won the 2019 Asian Cup?|Qatar|Japan|Saudi Arabia
+Which club won the 2005 Champions League after being 3-0 down?|Liverpool|AC Milan|Barcelona
+Who was the top scorer at the 2022 World Cup?|Kylian Mbappé|Messi|Giroud
+Who scored Spain's winning goal in the 2010 final?|Andrés Iniesta|Xavi|Fernando Torres
+Who scored the fastest hat-trick in Premier League history?|Sadio Mané|Agüero|Henry
+In which year did Denmark win the European Championship?|1992|1988|1996|2004
+Who is the youngest player to score at a World Cup?|Pelé|Mbappé|Messi
+Which club won the first European Cup?|Real Madrid|AC Milan|Benfica|Stade de Reims
+Which national team is nicknamed 'A Seleção'?|Brazil|Argentina|Colombia
+Who is nicknamed 'The Egyptian Pharaoh'?|Mohamed Salah|Mohamed Elneny|Trezeguet
+In which country is FC Barcelona based?|Spain|Italy|Portugal
+How many halves are in a regular match?|2|3|4
+What color is Brazil's home kit?|Yellow|Green|Blue
+Which club plays at the Santiago Bernabéu?|Real Madrid|Barcelona|Atletico Madrid
+Who won the 2018 World Cup?|France|Croatia|Belgium
+How many points is a league win worth?|3|2|1
+Which player wears number 10 and captains Argentina?|Lionel Messi|Di María|Martínez
+Which Saudi club is nicknamed 'The Leader'?|Al-Hilal|Al-Nassr|Al-Ittihad
+Which Saudi club is nicknamed 'The Global One'?|Al-Nassr|Al-Hilal|Al-Ahli
+Who is co-hosting the 2026 World Cup with Canada and Mexico?|United States|Brazil|Spain
+Who won the 2006 World Cup?|Italy|France|Germany
+Who won the 2002 World Cup?|Brazil|Germany|Turkey
+Who won Euro 2016?|Portugal|France|Germany
+Who won Euro 2020?|Italy|England|Spain
+Who coached Argentina at the 2022 World Cup?|Lionel Scaloni|Marcelo Bielsa|Diego Simeone
+Who won the 2018 Ballon d'Or?|Luka Modrić|Mbappé|Griezmann
+Who won the 2023 Ballon d'Or?|Lionel Messi|Haaland|Mbappé
+Which English club is nicknamed 'The Red Devils'?|Manchester United|Liverpool|Arsenal
+Which Italian club is nicknamed 'Rossoneri'?|AC Milan|Inter|Roma
+Which Arab team reached the 2022 World Cup semi-finals?|Morocco|Saudi Arabia|Tunisia
+Who won the 2023 Club World Cup?|Manchester City|Fluminense|Al Ahly
+In which city is Wembley Stadium?|London|Manchester|Liverpool
+Who won the 2022 Africa Cup of Nations?|Senegal|Egypt|Algeria
+Which club has won the most European Cups?|Real Madrid|AC Milan|Liverpool
+Which club is nicknamed 'Blaugrana'?|Barcelona|Valencia|Sevilla
+Who is Real Madrid's all-time top scorer?|Cristiano Ronaldo|Karim Benzema|Raúl
+Which Arab player won the Premier League Golden Boot?|Mohamed Salah|Riyad Mahrez|Sadio Mané
+Which national team is nicknamed 'The Indomitable Lions'?|Cameroon|Senegal|Nigeria
+Who won the 1998 World Cup?|France|Brazil|Italy
+Who won the 2019 Champions League?|Liverpool|Tottenham|Barcelona
+Who won the 1994 World Cup?|Brazil|Italy|Sweden
+Who won the 1986 World Cup?|Argentina|West Germany|England
+Who scored the 'Hand of God' goal?|Diego Maradona|Messi|Romário
+Which club surprisingly won the 2015-16 Premier League?|Leicester City|Tottenham|West Ham
+Who managed Manchester United from 1986 to 2013?|Alex Ferguson|Matt Busby|David Moyes
+Who is the Premier League's all-time top scorer?|Alan Shearer|Wayne Rooney|Harry Kane
+Who won the 2017 Confederations Cup?|Germany|Chile|Portugal
+Who won the 2012 Champions League in Munich?|Chelsea|Real Madrid|Liverpool
+Which country co-hosted the 2002 World Cup with South Korea?|Japan|China|Australia
+Who was the top scorer at the 2014 World Cup?|James Rodríguez|Messi|Müller
+Who won the 2015 Asian Cup?|Australia|South Korea|Japan
+Who won the 25th Gulf Cup in Basra?|Iraq|Oman|Saudi Arabia
+Who won the 2019 AFC Champions League?|Al-Hilal|Al-Nassr|Al-Ittihad
+Who won the 2022 Club World Cup?|Real Madrid|Al-Hilal|Flamengo
+Who coached Morocco at the 2022 World Cup?|Walid Regragui|Hervé Renard|Vahid Halilhodžić
+How many goals did Messi score at the 2022 World Cup?|7|5|8|6
+Who won La Liga in 2020-21?|Atletico Madrid|Real Madrid|Barcelona
+Who is the most expensive player in transfer history?|Neymar|Mbappé|Coutinho
+Who was Argentina's goalkeeper at the 2022 World Cup?|Emiliano Martínez|Franco Armani|Rulli
+Which club won the treble in 1998-99?|Manchester United|Arsenal|Liverpool
+Who is La Liga's all-time top scorer?|Lionel Messi|Cristiano Ronaldo|Telmo Zarra
+Which country has won the most Africa Cups of Nations?|Egypt|Cameroon|Ghana
+Who scored Germany's winning goal in the 2014 final?|Mario Götze|Thomas Müller|Klose|Schürrle
+Who is the only goalkeeper to win the Ballon d'Or?|Lev Yashin|De Gea|Manuel Neuer|Buffon
+Who beat Arsenal in the 2000 UEFA Cup final?|Galatasaray|Valencia|Porto
+Who is the youngest player to play in the Premier League?|Ethan Nwaneri|Harvey Elliott|Harry Wilson
+Who scored the fastest goal in World Cup history?|Hakan Şükür|Dempsey|Kim
+Who scored 13 goals in a single World Cup?|Just Fontaine|Gerd Müller|Klose|Ronaldo
+Who has played the most World Cup matches?|Lionel Messi|Lothar Matthäus|Paolo Maldini
+Who won the World Cup as a player and later as a coach?|Mario Zagallo|Joachim Löw|Carlo Ancelotti
+Who refereed the 2022 World Cup final?|Szymon Marciniak|Michael Oliver|Anthony Taylor|Felix Brych
+Who scored Italy's last penalty in the 2006 final?|Fabio Grosso|Totti|Pirlo|De Rossi
+Who was the first African to win the Ballon d'Or?|George Weah|Sadio Mané|Samuel Eto'o|Drogba
+In which year was the first Women's World Cup held?|1991|1995|1987|1999
+Who is the all-time top scorer in the Africa Cup of Nations?|Samuel Eto'o|Hossam Hassan|Drogba
+How many goals did Klose score at the World Cup?|16|15|14|13
+What was the score of the 2022 final before the shootout?|3-3|2-2|4-4|1-1
+Who was the first to score a hat-trick in a World Cup final?|Geoff Hurst|Pelé|Mbappé
+Who won the Premier League in 1992-93?|Manchester United|Blackburn|Aston Villa|Leeds
+What is Dortmund's stadium called?|Signal Iduna Park|Allianz Arena|Olympiastadion
+Which manager has won the most Champions League titles?|Carlo Ancelotti|Zidane|Ferguson|Guardiola
+Who won the first Asian Cup in 1956?|South Korea|Iran|Israel|India
+Who won the 2024 Ballon d'Or?|Rodri|Vinícius|Bellingham
+Who is the all-time top international scorer?|Cristiano Ronaldo|Ali Daei|Messi
+Who was the top scorer at the 2018 World Cup?|Harry Kane|Mbappé|Lukaku
+Who won the 1990 World Cup?|West Germany|Argentina|Italy
+Name a player who was in Chelsea's squad in 2023|Kante,Sterling,Mount,Enzo Fernandez,Koulibaly,Thiago Silva,Mendy,Havertz|Fofana,Cucurella,Jackson,Reece James,Chilwell,Azpilicueta,Gallagher,Mudryk,Felix,Nkunku|Palmer,Broja,Kepa,Badiashile,Aubameyang,Gusto,Chukwuemeka,Chalobah|Bettinelli,Lewis Hall,Humphreys,Datro Fofana,Bergstrom,Gilchrist
+Name a player from Argentina's 2022 World Cup-winning squad|Messi,Di Maria,Emiliano Martinez,Julian Alvarez,Lautaro Martinez,De Paul|Mac Allister,Enzo Fernandez,Dybala,Romero,Otamendi,Lisandro Martinez,Molina,Acuna,Paredes|Tagliafico,Montiel,Pezzella,Correa,Almada,Nicolas Gonzalez,Palacios,Foyth,Armani|Rulli,Guido Rodriguez,Alejandro Gomez
+Name an Arab player who played in the Premier League|Salah,Mahrez|Elneny,Ziyech,Marmoush,Boufal,Hegazi,Elmohamady|Trezeguet,Chamakh,Amrabat,Sobhi,Mido|Khazri,Ghaly
+Name a club that has won the European Champions League|Real Madrid,Barcelona,Liverpool,Bayern Munich,AC Milan|Manchester United,Chelsea,Inter Milan,Manchester City,Juventus,Paris Saint-Germain,Ajax|Porto,Benfica,Dortmund,Marseille,Aston Villa,Nottingham Forest,Hamburg|Steaua Bucharest,Red Star Belgrade,Feyenoord,PSV Eindhoven,Celtic
+Name a player who scored in a World Cup final|Mbappé,Messi,Zidane,Pelé,Ronaldo,Di María|Götze,Iniesta,Griezmann,Pogba,Materazzi,Hurst,Brehme,Kempes|Petit,Perisic,Müller,Breitner,Tardelli,Rossi,Altobelli,Valdano,Jairzinho,Carlos Alberto,Vava,Zagallo|Ghiggia,Schiaffino,Puskas,Helmut Rahn,Zito,Amarildo,Bertoni
+Name a country that has won the Africa Cup of Nations|Egypt,Cameroon,Ghana,Nigeria|Algeria,Ivory Coast,Senegal,Tunisia,Morocco|Zambia,South Africa|Sudan,Ethiopia,DR Congo,Congo
+Who was the first player to win the Ballon d'Or?|Stanley Matthews|Alfredo Di Stéfano|Raymond Kopa|Denis Law
+In which year did Nottingham Forest win their first European Cup?|1979|1978|1980|1977
+Who scored Greece's winner in the Euro 2004 final?|Angelos Charisteas|Theodoros Zagorakis|Dimitrios Diamantidis
+How many World Cup goals did Pelé score?|12|14|10|13
+Who refereed the 1966 World Cup final?|Gottfried Dienst|Ken Aston|Arthur Ellis
+In which year was FIFA founded?|1904|1900|1912|1930
+Who managed Greece to the Euro 2004 title?|Otto Rehhagel|Fabio Capello|Luiz Felipe Scolari|Guus Hiddink
+In which stadium was the 1930 World Cup final played?|Estadio Centenario|Maracanã|Wembley|Azteca
+Who scored the first goal in World Cup history?|Lucien Laurent|Guillermo Stábile|Pedro Cea
+Who won the Golden Boot at the 1982 World Cup?|Paolo Rossi|Zico|Karl-Heinz Rummenigge
+Who scored the fastest goal in Champions League history (10 seconds)?|Roy Makaay|Lewandowski|Franck Ribéry|Didier Drogba`};
+const ENQ=new Map();
+Object.entries(TR).forEach(([k,t])=>{let i=0;t.trim().split('\n').forEach(l=>{const m=l.match(/^@(\d+) /);if(m){i=+m[1];l=l.slice(m[0].length)}const q=Q[k][i],p=l.split('|');if(q)ENQ.set(q,q[1]=='o'?[p[0],'o',p.slice(1).map(x=>x.split(','))]:[p[0],q[1],...p.slice(1)]);i++})});
+const qx=q=>lang!='en'?q:(q.ge||q.uq?q:ENQ.get(q)||null);
+function setLang(l){if(l==lang)return;if((inLobby||(G&&G.i>=0&&!over))&&!confirm(lang=='en'?'Changing the language will reload the page and leave the current game. Continue?':'تغيير اللغة بيعيد تحميل الصفحة ويخرجك من اللعبة. تكمل؟'))return;try{localStorage.lang=l}catch(e){}location.reload()}
+document.documentElement.lang=lang;document.documentElement.dir=lang=='en'?'ltr':'rtl';
+{const b=$('#l'+lang);if(b)b.classList.add('on')}
+if(lang=='en'&&typeof MutationObserver!='undefined'){new MutationObserver(ms=>ms.forEach(m=>{m.addedNodes.forEach(trNode);if(m.type=='characterData'||m.type=='attributes')trNode(m.target)})).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['placeholder']});trNode(document.body)}
+let lastL,inLobby=0,rid='',roff=0,rtm;
+function banner(n){let b=$('#ob');if(!b){b=document.createElement('div');b.id='ob';document.body.appendChild(b)}b.textContent='⚪ المضيف غير متصل — جاري إعادة الاتصال... سيتم إخراجك بعد '+n+' ث'}
+function guest(id,re){
+  isHost=false;rid=id;if(!re){over=0;loading('جاري الاتصال...')}
+  const p=new Peer(undefined,PCFG);let okc=0;
+  p.on('error',e=>{if(re){try{p.destroy()}catch(_){}}else if(e&&e.type=='peer-unavailable')err('ما لقينا الغرفة، تأكد من الكود أو إن المضيف فاتح الصفحة');else if(!okc)err('تعذّر الاتصال بالسيرفر ('+(e&&e.type||'خطأ')+')')});
+  p.on('disconnected',()=>setTimeout(()=>{try{if(p.disconnected&&!p.destroyed)p.reconnect()}catch(_){}},1500));
+  p.on('open',()=>{const c=p.connect(id);
+    c.on('open',()=>{okc=1;if(re&&!roff){try{c.close();p.destroy()}catch(_){}return}peer=p;host=c;roff=0;clearInterval(rtm);const b=$('#ob');if(b)b.remove();c.send({t:'hi',n:me})});
+    c.on('data',m=>{if(m.t=='X'){over=1;err(m.r);return}onMsg(m)});
+    c.on('close',()=>{if(c==host&&!over)lost()})});
+}
+function lost(){
+  roff=Date.now();clearInterval(rtm);
+  if(inLobby&&lastL)onMsg({...lastL,names:lastL.names.map((x,i)=>i?x:{...x,o:1})});
+  banner(60);
+  rtm=setInterval(()=>{const n=60-Math.floor((Date.now()-roff)/1000);
+    if(n<=0){clearInterval(rtm);over=1;roff=0;const b=$('#ob');if(b)b.remove();try{peer.destroy()}catch(_){}err('المضيف غير متصل منذ دقيقة وتم إخراجك من الغرفة');return}
+    banner(n);guest(rid,1)},3000)}
+const rc=(location.hash.match(/r=([A-Za-z0-9]{4})/)||[])[1];
+rc?sJoin(rc.toUpperCase()):sName();
+</script></body></html>
